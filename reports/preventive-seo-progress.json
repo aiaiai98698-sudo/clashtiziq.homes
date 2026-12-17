@@ -1,0 +1,53 @@
+{
+  "auditVersion": "V2.0",
+  "project": "clash梯子全 (https://clashtiziq.homes)",
+  "mode": "read-only",
+  "auditedAt": "2026-12-17T22:57:54+08:00",
+  "baseline": {
+    "framework": "VitePress 1.6.4 + Vue 3 + TypeScript + Pagefind 1.6.0",
+    "distDir": "docs/.vitepress/dist",
+    "totalHtml": 147,
+    "indexableHtml": 145,
+    "sitemapUrls": 145,
+    "totalMd": 146,
+    "totalHanzi": 719779,
+    "pagefindIndexedPages": 146,
+    "pagefindIndexedWords": 112572,
+    "expectedIndexable": true
+  },
+  "coverageAndScore": {
+    "overallWeightedCoveragePct": 88.33,
+    "overallProvisionalScore": 97.17,
+    "dimensions": [
+      { "id": "D1", "name": "抓取、索引与规范化", "weightPct": 25, "coveragePct": 83.3, "score": 100.0, "blocked": 1 },
+      { "id": "D2", "name": "内容原创性与商业合规", "weightPct": 20, "coveragePct": 100.0, "score": 100.0, "blocked": 0 },
+      { "id": "D3", "name": "GEO/AEO 与内容完整性", "weightPct": 20, "coveragePct": 75.0, "score": 100.0, "blocked": 1 },
+      { "id": "D4", "name": "事实证据及可信度", "weightPct": 15, "coveragePct": 100.0, "score": 83.3, "blocked": 0 },
+      { "id": "D5", "name": "Head、Schema、SERP 与分享", "weightPct": 10, "coveragePct": 100.0, "score": 100.0, "blocked": 0 },
+      { "id": "D6", "name": "移动体验、性能、搜索与部署", "weightPct": 10, "coveragePct": 75.0, "score": 100.0, "blocked": 1 }
+    ]
+  },
+  "completedChecks": [
+    "E1_source_and_data_parity",
+    "E2_full_147_html_static_audit",
+    "E2_sitemap_robots_rss_headers_htaccess",
+    "E2_730_jsonld_nodes_and_142_faqpage_sync",
+    "E2_12463_internal_links_and_318_affiliate_links",
+    "E3_36_routes_and_5_endpoints_http_check",
+    "E3_5_core_routes_js_disabled_check",
+    "E3_10_viewports_320_to_1920_responsive",
+    "E3_pagefind_6_query_categories",
+    "E3_sticky_toc_and_copy_code_dom_check"
+  ],
+  "blockedOrNotRun": [
+    "E3_live_production_domain_https_and_cdn_headers (not yet deployed)",
+    "E4_gsc_bing_search_console_and_crux_field_metrics (no live platform credentials)",
+    "E4_external_ai_crawler_citation_observation (site not publicly live)"
+  ],
+  "openFindingsCount": {
+    "P0": 0,
+    "P1": 1,
+    "P2": 1,
+    "P3": 1
+  }
+}

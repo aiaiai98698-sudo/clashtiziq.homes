@@ -1,0 +1,1256 @@
+[
+  {
+    "fromEntityId": "brand:guangsuyun",
+    "relation": "supportsProtocol",
+    "toEntityId": "proto:vless",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "brand:guangsuyun",
+    "relation": "compatibleWith",
+    "toEntityId": "client:clash-verge-rev",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "brand:guangsuyun",
+    "relation": "hasEvidence",
+    "toEntityId": "evidence:EV-006",
+    "evidenceStatus": "本站真实实测"
+  },
+  {
+    "fromEntityId": "brand:guangsuyun",
+    "relation": "hasEvidence",
+    "toEntityId": "evidence:EV-020",
+    "evidenceStatus": "本站真实实测"
+  },
+  {
+    "fromEntityId": "brand:guangsuyun",
+    "relation": "hasEvidence",
+    "toEntityId": "evidence:EV-021",
+    "evidenceStatus": "本站真实实测"
+  },
+  {
+    "fromEntityId": "brand:guangsuyun",
+    "relation": "hasEvidence",
+    "toEntityId": "evidence:EV-022",
+    "evidenceStatus": "本站真实实测"
+  },
+  {
+    "fromEntityId": "brand:guangsuyun",
+    "relation": "hasEvidence",
+    "toEntityId": "evidence:EV-023",
+    "evidenceStatus": "本站真实实测"
+  },
+  {
+    "fromEntityId": "brand:guangsuyun",
+    "relation": "hasEvidence",
+    "toEntityId": "evidence:EV-024",
+    "evidenceStatus": "本站真实实测"
+  },
+  {
+    "fromEntityId": "brand:guangsuyun",
+    "relation": "usesNetworkLine",
+    "toEntityId": "net:net-iepl",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "brand:guangsuyun",
+    "relation": "usesNetworkLine",
+    "toEntityId": "net:net-iplc",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "brand:guangsuyun",
+    "relation": "comparableWith",
+    "toEntityId": "brand:twilight",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:guangsuyun",
+    "relation": "comparableWith",
+    "toEntityId": "brand:xingdaomeng",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:twilight",
+    "relation": "usesNetworkLine",
+    "toEntityId": "net:net-bgp",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:twilight",
+    "relation": "comparableWith",
+    "toEntityId": "brand:guangsuyun",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:twilight",
+    "relation": "comparableWith",
+    "toEntityId": "brand:globalcloud",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:flycat",
+    "relation": "hasEvidence",
+    "toEntityId": "evidence:EV-004",
+    "evidenceStatus": "本站真实实测"
+  },
+  {
+    "fromEntityId": "brand:flycat",
+    "relation": "comparableWith",
+    "toEntityId": "brand:invisible",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:flycat",
+    "relation": "comparableWith",
+    "toEntityId": "brand:flashleap",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:breezenet",
+    "relation": "supportsProtocol",
+    "toEntityId": "proto:vless",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:breezenet",
+    "relation": "hasEvidence",
+    "toEntityId": "evidence:EV-017",
+    "evidenceStatus": "本站真实实测"
+  },
+  {
+    "fromEntityId": "brand:breezenet",
+    "relation": "usesNetworkLine",
+    "toEntityId": "net:net-iepl",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:breezenet",
+    "relation": "comparableWith",
+    "toEntityId": "brand:guangsuyun",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:breezenet",
+    "relation": "comparableWith",
+    "toEntityId": "brand:kuaili",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:dalaoyun",
+    "relation": "supportsProtocol",
+    "toEntityId": "proto:vless",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:dalaoyun",
+    "relation": "usesNetworkLine",
+    "toEntityId": "net:net-iepl",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:dalaoyun",
+    "relation": "comparableWith",
+    "toEntityId": "brand:shandianshu",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:dalaoyun",
+    "relation": "comparableWith",
+    "toEntityId": "brand:yunjiexian",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:xingdaomeng",
+    "relation": "hasEvidence",
+    "toEntityId": "evidence:EV-014",
+    "evidenceStatus": "本站真实实测"
+  },
+  {
+    "fromEntityId": "brand:xingdaomeng",
+    "relation": "usesNetworkLine",
+    "toEntityId": "net:net-iepl",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:xingdaomeng",
+    "relation": "comparableWith",
+    "toEntityId": "brand:guangsuyun",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:xingdaomeng",
+    "relation": "comparableWith",
+    "toEntityId": "brand:ermaoyun",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:jilianyun",
+    "relation": "supportsProtocol",
+    "toEntityId": "proto:vless",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:jilianyun",
+    "relation": "hasEvidence",
+    "toEntityId": "evidence:EV-007",
+    "evidenceStatus": "本站真实实测"
+  },
+  {
+    "fromEntityId": "brand:jilianyun",
+    "relation": "usesNetworkLine",
+    "toEntityId": "net:net-iepl",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:jilianyun",
+    "relation": "comparableWith",
+    "toEntityId": "brand:guangnianti",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:speedworld",
+    "relation": "supportsProtocol",
+    "toEntityId": "proto:vless",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:speedworld",
+    "relation": "hasEvidence",
+    "toEntityId": "evidence:EV-012",
+    "evidenceStatus": "本站真实实测"
+  },
+  {
+    "fromEntityId": "brand:speedworld",
+    "relation": "usesNetworkLine",
+    "toEntityId": "net:net-iepl",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:speedworld",
+    "relation": "comparableWith",
+    "toEntityId": "brand:kexinyun",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:speedworld",
+    "relation": "comparableWith",
+    "toEntityId": "brand:flycat",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:invisible",
+    "relation": "usesNetworkLine",
+    "toEntityId": "net:net-iplc",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:invisible",
+    "relation": "comparableWith",
+    "toEntityId": "brand:flycat",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:invisible",
+    "relation": "comparableWith",
+    "toEntityId": "brand:sogoyun",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:u1s1",
+    "relation": "hasEvidence",
+    "toEntityId": "evidence:EV-002",
+    "evidenceStatus": "本站真实实测"
+  },
+  {
+    "fromEntityId": "brand:u1s1",
+    "relation": "usesNetworkLine",
+    "toEntityId": "net:net-iplc",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:u1s1",
+    "relation": "comparableWith",
+    "toEntityId": "brand:twilight",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:u1s1",
+    "relation": "comparableWith",
+    "toEntityId": "brand:globalcloud",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:weitu",
+    "relation": "supportsProtocol",
+    "toEntityId": "proto:trojan",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:weitu",
+    "relation": "hasEvidence",
+    "toEntityId": "evidence:EV-013",
+    "evidenceStatus": "本站真实实测"
+  },
+  {
+    "fromEntityId": "brand:weitu",
+    "relation": "usesNetworkLine",
+    "toEntityId": "net:net-iplc",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:weitu",
+    "relation": "comparableWith",
+    "toEntityId": "brand:worryfree",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:weitu",
+    "relation": "comparableWith",
+    "toEntityId": "brand:flashleap",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:guangnianti",
+    "relation": "supportsProtocol",
+    "toEntityId": "proto:vless",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:guangnianti",
+    "relation": "hasEvidence",
+    "toEntityId": "evidence:EV-005",
+    "evidenceStatus": "本站真实实测"
+  },
+  {
+    "fromEntityId": "brand:guangnianti",
+    "relation": "usesNetworkLine",
+    "toEntityId": "net:net-iepl",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:guangnianti",
+    "relation": "comparableWith",
+    "toEntityId": "brand:jilianyun",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:kuaili",
+    "relation": "supportsProtocol",
+    "toEntityId": "proto:vless",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:kuaili",
+    "relation": "hasEvidence",
+    "toEntityId": "evidence:EV-009",
+    "evidenceStatus": "本站真实实测"
+  },
+  {
+    "fromEntityId": "brand:kuaili",
+    "relation": "comparableWith",
+    "toEntityId": "brand:guangsuyun",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:kuaili",
+    "relation": "comparableWith",
+    "toEntityId": "brand:jilianyun",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:ermaoyun",
+    "relation": "supportsProtocol",
+    "toEntityId": "proto:vless",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:ermaoyun",
+    "relation": "hasEvidence",
+    "toEntityId": "evidence:EV-003",
+    "evidenceStatus": "本站真实实测"
+  },
+  {
+    "fromEntityId": "brand:ermaoyun",
+    "relation": "usesNetworkLine",
+    "toEntityId": "net:net-iepl",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:ermaoyun",
+    "relation": "comparableWith",
+    "toEntityId": "brand:xingdaomeng",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:ermaoyun",
+    "relation": "comparableWith",
+    "toEntityId": "brand:twilight",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:roxi",
+    "relation": "usesNetworkLine",
+    "toEntityId": "net:net-iepl",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:roxi",
+    "relation": "comparableWith",
+    "toEntityId": "brand:guangsuyun",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:roxi",
+    "relation": "comparableWith",
+    "toEntityId": "brand:u1s1",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:xiaoming-cloud",
+    "relation": "supportsProtocol",
+    "toEntityId": "proto:vless",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:xiaoming-cloud",
+    "relation": "compatibleWith",
+    "toEntityId": "client:clash-verge-rev",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:xiaoming-cloud",
+    "relation": "comparableWith",
+    "toEntityId": "brand:kuaili",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:xiaoming-cloud",
+    "relation": "comparableWith",
+    "toEntityId": "brand:guangsuyun",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:worryfree",
+    "relation": "hasEvidence",
+    "toEntityId": "evidence:EV-018",
+    "evidenceStatus": "本站真实实测"
+  },
+  {
+    "fromEntityId": "brand:worryfree",
+    "relation": "hasEvidence",
+    "toEntityId": "evidence:EV-019",
+    "evidenceStatus": "本站真实实测"
+  },
+  {
+    "fromEntityId": "brand:worryfree",
+    "relation": "comparableWith",
+    "toEntityId": "brand:civetnet",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:worryfree",
+    "relation": "comparableWith",
+    "toEntityId": "brand:flycat",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:firefly",
+    "relation": "supportsProtocol",
+    "toEntityId": "proto:vless",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:firefly",
+    "relation": "usesNetworkLine",
+    "toEntityId": "net:net-iplc",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:firefly",
+    "relation": "comparableWith",
+    "toEntityId": "brand:flashleap",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:firefly",
+    "relation": "comparableWith",
+    "toEntityId": "brand:flycat",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:yuzoucloud",
+    "relation": "supportsProtocol",
+    "toEntityId": "proto:vless",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:yuzoucloud",
+    "relation": "hasEvidence",
+    "toEntityId": "evidence:EV-016",
+    "evidenceStatus": "本站真实实测"
+  },
+  {
+    "fromEntityId": "brand:yuzoucloud",
+    "relation": "comparableWith",
+    "toEntityId": "brand:tiziyun",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:yuzoucloud",
+    "relation": "comparableWith",
+    "toEntityId": "brand:xingdaomeng",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:civetnet",
+    "relation": "hasEvidence",
+    "toEntityId": "evidence:EV-010",
+    "evidenceStatus": "本站真实实测"
+  },
+  {
+    "fromEntityId": "brand:civetnet",
+    "relation": "comparableWith",
+    "toEntityId": "brand:flycat",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:civetnet",
+    "relation": "comparableWith",
+    "toEntityId": "brand:worryfree",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:yifanyun",
+    "relation": "supportsProtocol",
+    "toEntityId": "proto:vless",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:yifanyun",
+    "relation": "supportsProtocol",
+    "toEntityId": "proto:shadowsocks",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:yifanyun",
+    "relation": "supportsProtocol",
+    "toEntityId": "proto:hysteria2",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:yifanyun",
+    "relation": "hasEvidence",
+    "toEntityId": "evidence:EV-015",
+    "evidenceStatus": "本站真实实测"
+  },
+  {
+    "fromEntityId": "brand:yifanyun",
+    "relation": "usesNetworkLine",
+    "toEntityId": "net:net-iepl",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:yifanyun",
+    "relation": "comparableWith",
+    "toEntityId": "brand:u1s1",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:yifanyun",
+    "relation": "comparableWith",
+    "toEntityId": "brand:breezenet",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:sogoyun",
+    "relation": "supportsProtocol",
+    "toEntityId": "proto:vless",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:sogoyun",
+    "relation": "hasEvidence",
+    "toEntityId": "evidence:EV-001",
+    "evidenceStatus": "本站真实实测"
+  },
+  {
+    "fromEntityId": "brand:sogoyun",
+    "relation": "usesNetworkLine",
+    "toEntityId": "net:net-iepl",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:sogoyun",
+    "relation": "usesNetworkLine",
+    "toEntityId": "net:net-bgp",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:sogoyun",
+    "relation": "comparableWith",
+    "toEntityId": "brand:kexinyun",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:sogoyun",
+    "relation": "comparableWith",
+    "toEntityId": "brand:speedworld",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:kexinyun",
+    "relation": "supportsProtocol",
+    "toEntityId": "proto:vless",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:kexinyun",
+    "relation": "hasEvidence",
+    "toEntityId": "evidence:EV-008",
+    "evidenceStatus": "本站真实实测"
+  },
+  {
+    "fromEntityId": "brand:kexinyun",
+    "relation": "usesNetworkLine",
+    "toEntityId": "net:net-iepl",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:kexinyun",
+    "relation": "comparableWith",
+    "toEntityId": "brand:speedworld",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:kexinyun",
+    "relation": "comparableWith",
+    "toEntityId": "brand:sogoyun",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:flashleap",
+    "relation": "supportsProtocol",
+    "toEntityId": "proto:vless",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:flashleap",
+    "relation": "supportsProtocol",
+    "toEntityId": "proto:trojan",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:flashleap",
+    "relation": "usesNetworkLine",
+    "toEntityId": "net:net-iplc",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:flashleap",
+    "relation": "comparableWith",
+    "toEntityId": "brand:firefly",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:flashleap",
+    "relation": "comparableWith",
+    "toEntityId": "brand:flycat",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:globalcloud",
+    "relation": "supportsProtocol",
+    "toEntityId": "proto:trojan",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:globalcloud",
+    "relation": "supportsProtocol",
+    "toEntityId": "proto:shadowsocks",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:globalcloud",
+    "relation": "hasEvidence",
+    "toEntityId": "evidence:EV-011",
+    "evidenceStatus": "本站真实实测"
+  },
+  {
+    "fromEntityId": "brand:globalcloud",
+    "relation": "usesNetworkLine",
+    "toEntityId": "net:net-iepl",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:globalcloud",
+    "relation": "usesNetworkLine",
+    "toEntityId": "net:net-iplc",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:globalcloud",
+    "relation": "usesNetworkLine",
+    "toEntityId": "net:net-bgp",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:globalcloud",
+    "relation": "comparableWith",
+    "toEntityId": "brand:twilight",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:globalcloud",
+    "relation": "comparableWith",
+    "toEntityId": "brand:u1s1",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:shandianshu",
+    "relation": "supportsProtocol",
+    "toEntityId": "proto:vless",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:shandianshu",
+    "relation": "usesNetworkLine",
+    "toEntityId": "net:net-iepl",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:shandianshu",
+    "relation": "comparableWith",
+    "toEntityId": "brand:dalaoyun",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:shandianshu",
+    "relation": "comparableWith",
+    "toEntityId": "brand:yunjiexian",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:yunjiexian",
+    "relation": "supportsProtocol",
+    "toEntityId": "proto:vless",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:yunjiexian",
+    "relation": "usesNetworkLine",
+    "toEntityId": "net:net-iepl",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:yunjiexian",
+    "relation": "comparableWith",
+    "toEntityId": "brand:dalaoyun",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:yunjiexian",
+    "relation": "comparableWith",
+    "toEntityId": "brand:shandianshu",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:liulianyun",
+    "relation": "supportsProtocol",
+    "toEntityId": "proto:vless",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:liulianyun",
+    "relation": "usesNetworkLine",
+    "toEntityId": "net:net-iepl",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:liulianyun",
+    "relation": "comparableWith",
+    "toEntityId": "brand:dalaoyun",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:liulianyun",
+    "relation": "comparableWith",
+    "toEntityId": "brand:shandianshu",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:shenxing",
+    "relation": "supportsProtocol",
+    "toEntityId": "proto:vless",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:shenxing",
+    "relation": "usesNetworkLine",
+    "toEntityId": "net:net-iepl",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:shenxing",
+    "relation": "comparableWith",
+    "toEntityId": "brand:dalaoyun",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:shenxing",
+    "relation": "comparableWith",
+    "toEntityId": "brand:tiziyun",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:huanqiuti",
+    "relation": "supportsProtocol",
+    "toEntityId": "proto:vless",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:huanqiuti",
+    "relation": "usesNetworkLine",
+    "toEntityId": "net:net-iepl",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:huanqiuti",
+    "relation": "comparableWith",
+    "toEntityId": "brand:dalaoyun",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:huanqiuti",
+    "relation": "comparableWith",
+    "toEntityId": "brand:shandianshu",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:tiziyun",
+    "relation": "supportsProtocol",
+    "toEntityId": "proto:vless",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:tiziyun",
+    "relation": "usesNetworkLine",
+    "toEntityId": "net:net-iepl",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:tiziyun",
+    "relation": "comparableWith",
+    "toEntityId": "brand:invisible",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:tiziyun",
+    "relation": "comparableWith",
+    "toEntityId": "brand:flycat",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:lingdongcloud",
+    "relation": "supportsProtocol",
+    "toEntityId": "proto:vless",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:lingdongcloud",
+    "relation": "supportsProtocol",
+    "toEntityId": "proto:trojan",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:lingdongcloud",
+    "relation": "usesNetworkLine",
+    "toEntityId": "net:net-iepl",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:lingdongcloud",
+    "relation": "comparableWith",
+    "toEntityId": "brand:wavenet",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:lingdongcloud",
+    "relation": "comparableWith",
+    "toEntityId": "brand:edgenova",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:wavenet",
+    "relation": "usesNetworkLine",
+    "toEntityId": "net:net-iepl",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:wavenet",
+    "relation": "comparableWith",
+    "toEntityId": "brand:lingdongcloud",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:wavenet",
+    "relation": "comparableWith",
+    "toEntityId": "brand:edgenova",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:edgenova",
+    "relation": "usesNetworkLine",
+    "toEntityId": "net:net-iepl",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:edgenova",
+    "relation": "usesNetworkLine",
+    "toEntityId": "net:net-iplc",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:edgenova",
+    "relation": "usesNetworkLine",
+    "toEntityId": "net:net-bgp",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "fromEntityId": "brand:edgenova",
+    "relation": "comparableWith",
+    "toEntityId": "brand:lingdongcloud",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "brand:edgenova",
+    "relation": "comparableWith",
+    "toEntityId": "brand:wavenet",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "fromEntityId": "client:clash-verge-rev",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:windows",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:clash-verge-rev",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:macos",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:clash-verge-rev",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:linux",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:v2rayn",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:windows",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:v2rayn",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:macos",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:v2rayn",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:linux",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:flclash",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:windows",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:flclash",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:macos",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:flclash",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:android",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:flclash",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:linux",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:clash-nyanpasu",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:windows",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:clash-nyanpasu",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:macos",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:clash-nyanpasu",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:linux",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:hiddify",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:windows",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:hiddify",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:macos",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:hiddify",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:android",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:hiddify",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:ios-ipados",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:hiddify",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:linux",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:karing",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:windows",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:karing",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:macos",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:karing",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:android",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:karing",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:ios-ipados",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:karing",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:linux",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:clash-mi",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:windows",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:clash-mi",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:macos",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:clash-mi",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:android",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:clash-mi",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:ios-ipados",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:clash-mi",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:linux",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:clash-party",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:windows",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:clash-party",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:macos",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:clash-party",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:linux",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:v2rayng",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:android",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:clash-meta-for-android",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:android",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:nekobox-android",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:android",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:sing-box-android",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:android",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:shadowrocket",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:ios-ipados",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:stash",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:ios-ipados",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:quantumult-x",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:ios-ipados",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:surge-ios",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:ios-ipados",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:sing-box-ios",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:ios-ipados",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:streisand",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:ios-ipados",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:potatso",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:ios-ipados",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:oneclick",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:ios-ipados",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:surge-mac",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:macos",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:sing-box-macos",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:macos",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:v2raya",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:windows",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:v2raya",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:macos",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:v2raya",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:linux",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:sing-box-desktop",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:windows",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:sing-box-desktop",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:linux",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:openclash",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:openwrt",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:passwall2",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:openwrt",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:nikki",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:openwrt",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "fromEntityId": "client:homeproxy",
+    "relation": "runsOnPlatform",
+    "toEntityId": "platform:openwrt",
+    "evidenceStatus": "品牌公开资料"
+  }
+]

@@ -1,0 +1,74 @@
+{
+  "specVersion": "V6.0",
+  "auditBaselineVersion": "V2.0",
+  "project": "clash梯子全 (https://clashtiziq.homes)",
+  "status": "awaiting-deployment",
+  "updatedAt": "2026-12-17",
+  "environmentMatrix": {
+    "devAndStagingNoindex": {
+      "status": "verified",
+      "mechanism": "INDEXABLE=false",
+      "verifiedOutputs": [
+        "robots.txt emits Disallow: /",
+        "HTML head emits <meta name=\"robots\" content=\"noindex, nofollow\">"
+      ]
+    },
+    "localProductionCandidate": {
+      "status": "pass",
+      "indexableDefault": true,
+      "distDir": "docs/.vitepress/dist",
+      "totalHtml": 147,
+      "indexableHtml": 145,
+      "noindexRoutes": ["/search/", "/404.html"],
+      "sitemapUrls": 145,
+      "pagefindIndexedPages": 146,
+      "pagefindIndexedWords": 112572,
+      "totalMdPages": 146,
+      "totalHanzi": 719779,
+      "tenKArticles": 13,
+      "maxHubSimilarity": 0.007,
+      "internalLinksChecked": 12406,
+      "brokenLinks": 0,
+      "orphanPages": 0,
+      "faqPages": 142,
+      "faqMismatches": 0,
+      "browserQaViewports": 10,
+      "browserJsErrors": 0,
+      "blockers": 0,
+      "optionalGrowthQueueCount": 19,
+      "simulatedFourCrawlerUaParity": "36/36 HTTP & head parity pass (Googlebot, bingbot, Baiduspider, Yisouspider; local only)"
+    },
+    "onlineVerified": {
+      "status": "blocked_awaiting_deployment",
+      "reason": "尚未推送到生产域名 https://clashtiziq.homes，未触发线上 DNS/TLS/CDN 实测"
+    },
+    "platformVerified": {
+      "status": "blocked_awaiting_credentials_and_deployment",
+      "reason": "尚未配置 Google/Bing/Baidu/神马真实站长验证码（SITE_VERIFY_*）及 IndexNow 密钥，未执行线上提交"
+    }
+  },
+  "inheritedV2Baseline": {
+    "overallProvisionalScore": 97.17,
+    "overallWeightedCoveragePct": 88.33,
+    "resolvedFindings": ["FIND-001", "FIND-002"],
+    "openFindings": {
+      "P0": 0,
+      "P1": 1,
+      "P2": 1,
+      "P3": 1
+    }
+  },
+  "infrastructureHardenedInV6": [
+    "scripts/sync-public-files.mjs: 为 Cloudflare Pages /og/* 补充 Cache-Control: public, max-age=2592000 缓存规则，确保生产环境永不输出 X-Robots-Tag: noindex",
+    "deploy/.htaccess: 补充 DirectorySlash On 与 index.html -> / 的 301 规范目录跳转，保持与 Clean URL 及 canonical 一致",
+    "scripts/audit-prelaunch-seo.mjs & package.json (audit:prelaunch): 实现 V6.0 四支柱构建产物校验与内容扩充队列生成",
+    "reports/prelaunch-seo-validation.json & reports/content-repair-queue.json: 自动生成 147 页面全量上线前状态清单与 19 条 B/C 级可选扩充候选队列"
+  ],
+  "userManualActionsRequired": [
+    "使用 git 推送并部署至 Cloudflare Pages 或 Apache 虚拟主机，绑定域名 https://clashtiziq.homes",
+    "在 Google Search Console、Bing Webmaster Tools、百度搜索资源平台、神马搜索站长平台获取真实验证令牌",
+    "通过环境变量 SITE_VERIFY_GOOGLE / SITE_VERIFY_BING / SITE_VERIFY_BAIDU / SITE_VERIFY_SHENMA 注入构建后重新发布（禁止写入假占位符）",
+    "生成并放置 IndexNow key 文件至 docs/public/<KEY>.txt 后，执行 INDEXNOW_KEY=<KEY> node scripts/indexnow.mjs --submit 提交 145 个规范 URL",
+    "在四平台提交 https://clashtiziq.homes/sitemap.xml 与 https://clashtiziq.homes/rss.xml（如支持），上线 14 天后导出真实数据运行 npm run gsc:import"
+  ]
+}

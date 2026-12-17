@@ -1,0 +1,39 @@
+{
+  "name": "clashtiziq-homes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "clash梯子全 (https://clashtiziq.homes) — 中文 Clash 梯子推荐、机场品牌评测、订阅导航与网络消费决策平台",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "check": "tsc --noEmit && node scripts/validate-data.mjs",
+    "build": "npm run prebuild:assets && vitepress build docs",
+    "prebuild:assets": "node scripts/sync-public-files.mjs",
+    "postbuild": "node scripts/postbuild.mjs && npx pagefind --site docs/.vitepress/dist --force-language zh-cn",
+    "preview": "vitepress preview docs",
+    "audit": "npm run audit:seo && npm run audit:content && npm run audit:links && npm run audit:prelaunch",
+    "audit:prelaunch": "node scripts/audit-prelaunch-seo.mjs",
+    "audit:seo": "node scripts/audit-seo.mjs",
+    "audit:content": "node scripts/audit-content.mjs",
+    "audit:links": "node scripts/audit-links.mjs",
+    "test": "node scripts/run-tests.mjs",
+    "test:browser": "node scripts/browser-qa.mjs",
+    "thumbs:build": "node scripts/build-media-assets.mjs",
+    "gsc:import": "node scripts/import-gsc.mjs",
+    "indexnow": "node scripts/indexnow.mjs --dry-run"
+  },
+  "dependencies": {
+    "vitepress": "^1.6.3",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "pagefind": "^1.3.0",
+    "playwright-core": "^1.50.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}

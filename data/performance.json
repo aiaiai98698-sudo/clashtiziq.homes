@@ -1,0 +1,977 @@
+[
+  {
+    "recordId": "PERF-001",
+    "brandId": "sogoyun",
+    "brandName": "SOGO云",
+    "evidenceId": "EV-001",
+    "recordKind": "截图批次实测",
+    "observedAt": "2026-08-11 18:57:59 CST",
+    "protocol": "Shadowsocks",
+    "toolOrCondition": "MAI-TEST-BOT 2.0.0-dev · 珠海联通 5Gbps / 32 线程（Ping 5 次）",
+    "evidenceStatus": "本站真实实测",
+    "regions": [],
+    "limitations": "原始机器读数未附带，完整节点延迟与速度曲线请直接核对原始截图。"
+  },
+  {
+    "recordId": "PERF-002",
+    "brandId": "u1s1",
+    "brandName": "U1S1",
+    "evidenceId": "EV-002",
+    "recordKind": "截图批次实测",
+    "observedAt": "2026-08-11 22:33:29 CST",
+    "protocol": "Shadowsocks",
+    "toolOrCondition": "MAI-TEST-BOT 2.0.0-dev · 珠海联通 5Gbps / 32 线程（Ping 5 次）",
+    "evidenceStatus": "本站真实实测",
+    "regions": [],
+    "limitations": "原始机器读数未附带，完整节点延迟与速度曲线请直接核对原始截图。"
+  },
+  {
+    "recordId": "PERF-003",
+    "brandId": "ermaoyun",
+    "brandName": "二猫云",
+    "evidenceId": "EV-003",
+    "recordKind": "截图批次实测",
+    "observedAt": "2026-08-11 10:45:27 CST",
+    "protocol": "Shadowsocks",
+    "toolOrCondition": "MAI-TEST-BOT 2.0.0-dev · 珠海联通 5Gbps / 32 线程（Ping 5 次）",
+    "evidenceStatus": "本站真实实测",
+    "regions": [],
+    "limitations": "原始机器读数未附带，完整节点延迟与速度曲线请直接核对原始截图。"
+  },
+  {
+    "recordId": "PERF-004",
+    "brandId": "flycat",
+    "brandName": "飞猫云",
+    "evidenceId": "EV-004",
+    "recordKind": "截图批次实测",
+    "observedAt": "2026-08-11 08:52:30 CST",
+    "protocol": "Shadowsocks",
+    "toolOrCondition": "MAI-TEST-BOT 2.0.0-dev · 珠海联通 5Gbps / 32 线程（Ping 5 次）",
+    "evidenceStatus": "本站真实实测",
+    "regions": [],
+    "limitations": "原始机器读数未附带，完整节点延迟与速度曲线请直接核对原始截图。"
+  },
+  {
+    "recordId": "PERF-005",
+    "brandId": "guangnianti",
+    "brandName": "光年梯",
+    "evidenceId": "EV-005",
+    "recordKind": "截图批次实测",
+    "observedAt": "2026-08-11 14:38:04 CST",
+    "protocol": "Shadowsocks",
+    "toolOrCondition": "MAI-TEST-BOT 2.0.0-dev · 珠海联通 5Gbps / 32 线程（Ping 5 次）",
+    "evidenceStatus": "本站真实实测",
+    "regions": [],
+    "limitations": "原始机器读数未附带，完整节点延迟与速度曲线请直接核对原始截图。"
+  },
+  {
+    "recordId": "PERF-006",
+    "brandId": "guangsuyun",
+    "brandName": "光速云",
+    "evidenceId": "EV-006",
+    "recordKind": "截图批次实测",
+    "observedAt": "2026-08-11 14:32:56 CST",
+    "protocol": "Shadowsocks",
+    "toolOrCondition": "MAI-TEST-BOT 2.0.0-dev · 珠海联通 5Gbps / 32 线程（Ping 5 次）",
+    "evidenceStatus": "本站真实实测",
+    "regions": [],
+    "limitations": "原始机器读数未附带，完整节点延迟与速度曲线请直接核对原始截图。"
+  },
+  {
+    "recordId": "PERF-007",
+    "brandId": "jilianyun",
+    "brandName": "极连云",
+    "evidenceId": "EV-007",
+    "recordKind": "截图批次实测",
+    "observedAt": "2026-08-11 22:46:50 CST",
+    "protocol": "Shadowsocks",
+    "toolOrCondition": "MAI-TEST-BOT 2.0.0-dev · 珠海联通 5Gbps / 32 线程（Ping 5 次）",
+    "evidenceStatus": "本站真实实测",
+    "regions": [],
+    "limitations": "原始机器读数未附带，完整节点延迟与速度曲线请直接核对原始截图。"
+  },
+  {
+    "recordId": "PERF-008",
+    "brandId": "kexinyun",
+    "brandName": "可信云",
+    "evidenceId": "EV-008",
+    "recordKind": "截图批次实测",
+    "observedAt": "2026-08-11 15:32:35 CST",
+    "protocol": "Shadowsocks",
+    "toolOrCondition": "MAI-TEST-BOT 2.0.0-dev · 珠海联通 5Gbps / 32 线程（Ping 5 次）",
+    "evidenceStatus": "本站真实实测",
+    "regions": [],
+    "limitations": "原始机器读数未附带，完整节点延迟与速度曲线请直接核对原始截图。"
+  },
+  {
+    "recordId": "PERF-009",
+    "brandId": "kuaili",
+    "brandName": "快狸",
+    "evidenceId": "EV-009",
+    "recordKind": "截图批次实测",
+    "observedAt": "2026-08-11 19:52:22 CST",
+    "protocol": "VLESS",
+    "toolOrCondition": "main 4.3.3 (696) / miaosu 4.7.0 (A11-32) · 珠海联通 9Gbps / 32 线程",
+    "evidenceStatus": "本站真实实测",
+    "regions": [],
+    "limitations": "原始机器读数未附带，完整节点延迟与速度曲线请直接核对原始截图。"
+  },
+  {
+    "recordId": "PERF-010",
+    "brandId": "civetnet",
+    "brandName": "灵猫网络",
+    "evidenceId": "EV-010",
+    "recordKind": "截图批次实测",
+    "observedAt": "2026-08-11 18:45:40 CST",
+    "protocol": "Shadowsocks",
+    "toolOrCondition": "MAI-TEST-BOT 2.0.0-dev · 珠海联通 5Gbps / 32 线程（Ping 5 次）",
+    "evidenceStatus": "本站真实实测",
+    "regions": [],
+    "limitations": "原始机器读数未附带，完整节点延迟与速度曲线请直接核对原始截图。"
+  },
+  {
+    "recordId": "PERF-011",
+    "brandId": "globalcloud",
+    "brandName": "全球云",
+    "evidenceId": "EV-011",
+    "recordKind": "截图批次实测",
+    "observedAt": "2026-08-11 15:50:43 CST",
+    "protocol": "Shadowsocks",
+    "toolOrCondition": "MAI-TEST-BOT 2.0.0-dev · 珠海联通 5Gbps / 32 线程（Ping 5 次）",
+    "evidenceStatus": "本站真实实测",
+    "regions": [],
+    "limitations": "原始机器读数未附带，完整节点延迟与速度曲线请直接核对原始截图。"
+  },
+  {
+    "recordId": "PERF-012",
+    "brandId": "speedworld",
+    "brandName": "速界",
+    "evidenceId": "EV-012",
+    "recordKind": "截图批次实测",
+    "observedAt": "2026-08-11 15:39:36 CST",
+    "protocol": "Shadowsocks",
+    "toolOrCondition": "MAI-TEST-BOT 2.0.0-dev · 珠海联通 5Gbps / 32 线程（Ping 5 次）",
+    "evidenceStatus": "本站真实实测",
+    "regions": [],
+    "limitations": "原始机器读数未附带，完整节点延迟与速度曲线请直接核对原始截图。"
+  },
+  {
+    "recordId": "PERF-013",
+    "brandId": "weitu",
+    "brandName": "唯兔云",
+    "evidenceId": "EV-013",
+    "recordKind": "截图批次实测",
+    "observedAt": "2026-08-11 13:55:08 CST",
+    "protocol": "Shadowsocks",
+    "toolOrCondition": "MAI-TEST-BOT 2.0.0-dev · 珠海联通 5Gbps / 32 线程（Ping 5 次）",
+    "evidenceStatus": "本站真实实测",
+    "regions": [],
+    "limitations": "原始机器读数未附带，完整节点延迟与速度曲线请直接核对原始截图。"
+  },
+  {
+    "recordId": "PERF-014",
+    "brandId": "xingdaomeng",
+    "brandName": "星岛梦",
+    "evidenceId": "EV-014",
+    "recordKind": "截图批次实测",
+    "observedAt": "2026-08-11 01:48:13 CST",
+    "protocol": "Shadowsocks",
+    "toolOrCondition": "MAI-TEST-BOT 2.0.0-dev · 珠海联通 5Gbps / 32 线程（Ping 5 次）",
+    "evidenceStatus": "本站真实实测",
+    "regions": [],
+    "limitations": "原始机器读数未附带，完整节点延迟与速度曲线请直接核对原始截图。"
+  },
+  {
+    "recordId": "PERF-015",
+    "brandId": "yifanyun",
+    "brandName": "一翻云",
+    "evidenceId": "EV-015",
+    "recordKind": "截图批次实测",
+    "observedAt": "2026-08-11 00:21:30 CST",
+    "protocol": "Shadowsocks",
+    "toolOrCondition": "MAI-TEST-BOT 2.0.0-dev · 珠海联通 5Gbps / 32 线程（Ping 5 次）",
+    "evidenceStatus": "本站真实实测",
+    "regions": [],
+    "limitations": "原始机器读数未附带，完整节点延迟与速度曲线请直接核对原始截图。"
+  },
+  {
+    "recordId": "PERF-016",
+    "brandId": "yuzoucloud",
+    "brandName": "宇宙云",
+    "evidenceId": "EV-016",
+    "recordKind": "截图批次实测",
+    "observedAt": "2026-08-11 21:04:24 CST",
+    "protocol": "VLESS",
+    "toolOrCondition": "main 4.3.3 (696) / miaosu 4.7.0 (A11-32) · 珠海联通 9Gbps / 32 线程",
+    "evidenceStatus": "本站真实实测",
+    "regions": [],
+    "limitations": "原始机器读数未附带，完整节点延迟与速度曲线请直接核对原始截图。"
+  },
+  {
+    "recordId": "PERF-017",
+    "brandId": "breezenet",
+    "brandName": "微风网络",
+    "evidenceId": "EV-017",
+    "recordKind": "截图批次实测",
+    "observedAt": "2026-07-19 18:38:20 CST",
+    "protocol": "VLESS",
+    "toolOrCondition": "MiaoKo 主端 4.3.3 (696) / 喵速 4.7.0 (A11-32) · 珠海联通 9Gbps · 32 线程（50/50 节点）",
+    "evidenceStatus": "本站真实实测",
+    "regions": [],
+    "limitations": "截图批次单次观测，仅反映当次测试环境与时间窗口。"
+  },
+  {
+    "recordId": "PERF-018",
+    "brandId": "worryfree",
+    "brandName": "无忧链接",
+    "evidenceId": "EV-018",
+    "recordKind": "截图批次实测",
+    "observedAt": "2026-07-18 21:40:48 CST",
+    "protocol": "VLESS",
+    "toolOrCondition": "MiaoKo 主端 4.3.3 (696) / 喵速 4.7.0 (A11-32) · 珠海联通 9Gbps · 32 线程（50/50 节点）",
+    "evidenceStatus": "本站真实实测",
+    "regions": [],
+    "limitations": "截图批次单次观测，仅反映当次测试环境与时间窗口。"
+  },
+  {
+    "recordId": "PERF-019",
+    "brandId": "worryfree",
+    "brandName": "无忧链接",
+    "evidenceId": "EV-019",
+    "recordKind": "截图批次实测",
+    "observedAt": "2026-07-18 21:47:23 CST",
+    "protocol": "VLESS",
+    "toolOrCondition": "MiaoKo 自定义测试 ynd - 御三家流媒体 · 珠海联通 9Gbps · 32 线程（50/50 节点）",
+    "evidenceStatus": "本站真实实测",
+    "regions": [],
+    "limitations": "截图批次单次观测，仅反映当次测试环境与时间窗口。"
+  },
+  {
+    "recordId": "PERF-020",
+    "brandId": "guangsuyun",
+    "brandName": "光速云",
+    "evidenceId": "EV-020",
+    "recordKind": "截图批次实测",
+    "observedAt": "2026-08-19 12:13 CST（按采集时间戳归档）",
+    "protocol": "Shadowsocks",
+    "toolOrCondition": "MiaoKo 自定义测试 normalspeed（主端 4.3.3 / 喵速 SC-2.3.1） · A-长沙电信 @ 2Gbps · 6 线程（62/62 节点）",
+    "evidenceStatus": "本站真实实测",
+    "regions": [],
+    "limitations": "详见原始截图各节点明细分行；不推断全天候晚高峰均速。"
+  },
+  {
+    "recordId": "PERF-021",
+    "brandId": "guangsuyun",
+    "brandName": "光速云",
+    "evidenceId": "EV-021",
+    "recordKind": "截图批次实测",
+    "observedAt": "2026-08-19 12:13 CST（按采集时间戳归档）",
+    "protocol": "Shadowsocks",
+    "toolOrCondition": "MiaoKo 自定义测试 normalspeed（主端 4.3.3 / 喵速 SC-2.3.1） · A-广西移动 @ 2Gbps · 6 线程（62/62 节点）",
+    "evidenceStatus": "本站真实实测",
+    "regions": [],
+    "limitations": "详见原始截图各节点明细分行；不推断全天候晚高峰均速。"
+  },
+  {
+    "recordId": "PERF-022",
+    "brandId": "guangsuyun",
+    "brandName": "光速云",
+    "evidenceId": "EV-022",
+    "recordKind": "截图批次实测",
+    "observedAt": "2026-08-19 12:13 CST（按采集时间戳归档）",
+    "protocol": "Shadowsocks",
+    "toolOrCondition": "MiaoKo 自定义测试 normalspeed（主端 4.3.3 / 喵速 SC-2.3.1） · 河北联通 @ 2Gbps · 6 线程（62/62 节点）",
+    "evidenceStatus": "本站真实实测",
+    "regions": [],
+    "limitations": "详见原始截图各节点明细分行；不推断全天候晚高峰均速。"
+  },
+  {
+    "recordId": "PERF-023",
+    "brandId": "guangsuyun",
+    "brandName": "光速云",
+    "evidenceId": "EV-023",
+    "recordKind": "截图批次实测",
+    "observedAt": "2026-08-19 12:18 CST（按采集时间戳归档）",
+    "protocol": "VLESS / AnyTLS",
+    "toolOrCondition": "MiaoKo 自定义测试 test - 基础流媒体（主端 4.3.3 / 喵速 4.7.0） · 珠海联通 9Gbps 单线程（70/70 节点）",
+    "evidenceStatus": "本站真实实测",
+    "regions": [],
+    "limitations": "详见原始截图各节点明细分行；不推断全天候晚高峰均速。"
+  },
+  {
+    "recordId": "PERF-024",
+    "brandId": "guangsuyun",
+    "brandName": "光速云",
+    "evidenceId": "EV-024",
+    "recordKind": "截图批次实测",
+    "observedAt": "2026-08-19 12:20 CST（按采集时间戳归档）",
+    "protocol": "VLESS",
+    "toolOrCondition": "MiaoKo 自定义测试 speed - 订阅速度（主端 4.3.3 / 喵速 4.7.0） · 珠海联通 9Gbps 单线程 · 线程=1（70 节点样本前 60 展示）",
+    "evidenceStatus": "本站真实实测",
+    "regions": [],
+    "limitations": "详见原始截图各节点明细分行；不推断全天候晚高峰均速。"
+  },
+  {
+    "recordId": "HIST-001",
+    "brandId": "guangsuyun",
+    "brandName": "光速云",
+    "evidenceId": null,
+    "recordKind": "历史文字测速资料",
+    "observedAt": "资料未标注具体测试日",
+    "protocol": "VLESS",
+    "toolOrCondition": "原资料标注非晚高峰文字记录（未附原始截图）",
+    "evidenceStatus": "用户提供资料",
+    "regions": [
+      {
+        "region": "香港",
+        "latencyMs": 22.0,
+        "downloadMbps": 529.0
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 41.0,
+        "downloadMbps": 114.0
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 46.0,
+        "downloadMbps": 387.0
+      },
+      {
+        "region": "日本",
+        "latencyMs": 57.0,
+        "downloadMbps": 135.0
+      },
+      {
+        "region": "美国",
+        "latencyMs": 143.0,
+        "downloadMbps": 18.0
+      }
+    ],
+    "limitations": "属用户提供历史文字记录，非本站独立执行测试，不用于性能排行。"
+  },
+  {
+    "recordId": "HIST-002",
+    "brandId": "twilight",
+    "brandName": "暮光加速",
+    "evidenceId": null,
+    "recordKind": "历史文字测速资料",
+    "observedAt": "资料未标注具体测试日",
+    "protocol": "未公开/待核实",
+    "toolOrCondition": "原资料标注非晚高峰文字记录（未附原始截图）",
+    "evidenceStatus": "用户提供资料",
+    "regions": [
+      {
+        "region": "香港",
+        "latencyMs": 26.0,
+        "downloadMbps": 509.0
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 40.0,
+        "downloadMbps": 107.0
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 43.0,
+        "downloadMbps": 419.0
+      },
+      {
+        "region": "日本",
+        "latencyMs": 53.0,
+        "downloadMbps": 150.0
+      },
+      {
+        "region": "美国",
+        "latencyMs": 160.0,
+        "downloadMbps": 19.0
+      }
+    ],
+    "limitations": "属用户提供历史文字记录，非本站独立执行测试，不用于性能排行。"
+  },
+  {
+    "recordId": "HIST-003",
+    "brandId": "flycat",
+    "brandName": "飞猫云",
+    "evidenceId": null,
+    "recordKind": "历史文字测速资料",
+    "observedAt": "资料未标注具体测试日",
+    "protocol": "未公开/待核实",
+    "toolOrCondition": "原资料标注非晚高峰文字记录（未附原始截图）",
+    "evidenceStatus": "用户提供资料",
+    "regions": [
+      {
+        "region": "香港",
+        "latencyMs": 21.0,
+        "downloadMbps": 526.0
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 41.0,
+        "downloadMbps": 116.0
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 45.0,
+        "downloadMbps": 413.0
+      },
+      {
+        "region": "日本",
+        "latencyMs": 54.0,
+        "downloadMbps": 138.0
+      },
+      {
+        "region": "美国",
+        "latencyMs": 178.0,
+        "downloadMbps": 14.0
+      }
+    ],
+    "limitations": "属用户提供历史文字记录，非本站独立执行测试，不用于性能排行。"
+  },
+  {
+    "recordId": "HIST-004",
+    "brandId": "breezenet",
+    "brandName": "微风网络",
+    "evidenceId": null,
+    "recordKind": "历史文字测速资料",
+    "observedAt": "资料未标注具体测试日",
+    "protocol": "VLESS",
+    "toolOrCondition": "原资料标注非晚高峰文字记录（未附原始截图）",
+    "evidenceStatus": "用户提供资料",
+    "regions": [
+      {
+        "region": "香港",
+        "latencyMs": 25.0,
+        "downloadMbps": 546.0
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 40.0,
+        "downloadMbps": 115.0
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 43.0,
+        "downloadMbps": 384.0
+      },
+      {
+        "region": "日本",
+        "latencyMs": 54.0,
+        "downloadMbps": 131.0
+      },
+      {
+        "region": "美国",
+        "latencyMs": 167.0,
+        "downloadMbps": 17.0
+      }
+    ],
+    "limitations": "属用户提供历史文字记录，非本站独立执行测试，不用于性能排行。"
+  },
+  {
+    "recordId": "HIST-005",
+    "brandId": "xingdaomeng",
+    "brandName": "星岛梦",
+    "evidenceId": null,
+    "recordKind": "历史文字测速资料",
+    "observedAt": "资料未标注具体测试日",
+    "protocol": "未公开/待核实",
+    "toolOrCondition": "原资料标注非晚高峰文字记录（未附原始截图）",
+    "evidenceStatus": "用户提供资料",
+    "regions": [
+      {
+        "region": "香港",
+        "latencyMs": 27.0,
+        "downloadMbps": 504.0
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 41.0,
+        "downloadMbps": 103.0
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 44.0,
+        "downloadMbps": 411.0
+      },
+      {
+        "region": "日本",
+        "latencyMs": 57.0,
+        "downloadMbps": 136.0
+      },
+      {
+        "region": "美国",
+        "latencyMs": 177.0,
+        "downloadMbps": 18.0
+      }
+    ],
+    "limitations": "属用户提供历史文字记录，非本站独立执行测试，不用于性能排行。"
+  },
+  {
+    "recordId": "HIST-006",
+    "brandId": "invisible",
+    "brandName": "隐形人",
+    "evidenceId": null,
+    "recordKind": "历史文字测速资料",
+    "observedAt": "资料未标注具体测试日",
+    "protocol": "未公开/待核实",
+    "toolOrCondition": "原资料标注非晚高峰文字记录（未附原始截图）",
+    "evidenceStatus": "用户提供资料",
+    "regions": [
+      {
+        "region": "香港",
+        "latencyMs": null,
+        "downloadMbps": null
+      },
+      {
+        "region": "日本",
+        "latencyMs": null,
+        "downloadMbps": null
+      },
+      {
+        "region": "美国",
+        "latencyMs": null,
+        "downloadMbps": null
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": null,
+        "downloadMbps": null
+      },
+      {
+        "region": "台湾",
+        "latencyMs": null,
+        "downloadMbps": null
+      }
+    ],
+    "limitations": "属用户提供历史文字记录，非本站独立执行测试，不用于性能排行。"
+  },
+  {
+    "recordId": "HIST-007",
+    "brandId": "u1s1",
+    "brandName": "U1S1",
+    "evidenceId": null,
+    "recordKind": "历史文字测速资料",
+    "observedAt": "资料未标注具体测试日",
+    "protocol": "未公开/待核实",
+    "toolOrCondition": "原资料标注非晚高峰文字记录（未附原始截图）",
+    "evidenceStatus": "用户提供资料",
+    "regions": [
+      {
+        "region": "香港",
+        "latencyMs": 24.0,
+        "downloadMbps": 538.0
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 39.0,
+        "downloadMbps": 107.0
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 46.0,
+        "downloadMbps": 414.0
+      },
+      {
+        "region": "日本",
+        "latencyMs": 57.0,
+        "downloadMbps": 133.0
+      },
+      {
+        "region": "美国",
+        "latencyMs": 134.0,
+        "downloadMbps": 20.0
+      }
+    ],
+    "limitations": "属用户提供历史文字记录，非本站独立执行测试，不用于性能排行。"
+  },
+  {
+    "recordId": "HIST-008",
+    "brandId": "weitu",
+    "brandName": "唯兔云",
+    "evidenceId": null,
+    "recordKind": "历史文字测速资料",
+    "observedAt": "资料未标注具体测试日",
+    "protocol": "Trojan",
+    "toolOrCondition": "原资料标注非晚高峰文字记录（未附原始截图）",
+    "evidenceStatus": "用户提供资料",
+    "regions": [
+      {
+        "region": "香港",
+        "latencyMs": 27.0,
+        "downloadMbps": 500.0
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 37.0,
+        "downloadMbps": 100.0
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 44.0,
+        "downloadMbps": 414.0
+      },
+      {
+        "region": "日本",
+        "latencyMs": 56.0,
+        "downloadMbps": 147.0
+      },
+      {
+        "region": "美国",
+        "latencyMs": 179.0,
+        "downloadMbps": 17.0
+      }
+    ],
+    "limitations": "属用户提供历史文字记录，非本站独立执行测试，不用于性能排行。"
+  },
+  {
+    "recordId": "HIST-009",
+    "brandId": "ermaoyun",
+    "brandName": "二猫云",
+    "evidenceId": null,
+    "recordKind": "历史文字测速资料",
+    "observedAt": "资料未标注具体测试日",
+    "protocol": "VLESS",
+    "toolOrCondition": "原资料标注非晚高峰文字记录（未附原始截图）",
+    "evidenceStatus": "用户提供资料",
+    "regions": [
+      {
+        "region": "香港",
+        "latencyMs": 22.0,
+        "downloadMbps": 481.0
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 41.0,
+        "downloadMbps": 118.0
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 46.0,
+        "downloadMbps": 407.0
+      },
+      {
+        "region": "日本",
+        "latencyMs": 53.0,
+        "downloadMbps": 143.0
+      },
+      {
+        "region": "美国",
+        "latencyMs": 134.0,
+        "downloadMbps": 17.0
+      }
+    ],
+    "limitations": "属用户提供历史文字记录，非本站独立执行测试，不用于性能排行。"
+  },
+  {
+    "recordId": "HIST-010",
+    "brandId": "xiaoming-cloud",
+    "brandName": "小明 Cloud",
+    "evidenceId": null,
+    "recordKind": "历史文字测速资料",
+    "observedAt": "资料未标注具体测试日",
+    "protocol": "VLESS",
+    "toolOrCondition": "原资料标注非晚高峰文字记录（未附原始截图）",
+    "evidenceStatus": "用户提供资料",
+    "regions": [
+      {
+        "region": "香港",
+        "latencyMs": 25.0,
+        "downloadMbps": 429.0
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 31.0,
+        "downloadMbps": 104.0
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 36.0,
+        "downloadMbps": 287.0
+      },
+      {
+        "region": "日本",
+        "latencyMs": 67.0,
+        "downloadMbps": 105.0
+      },
+      {
+        "region": "美国",
+        "latencyMs": 123.0,
+        "downloadMbps": 12.0
+      }
+    ],
+    "limitations": "属用户提供历史文字记录，非本站独立执行测试，不用于性能排行。"
+  },
+  {
+    "recordId": "HIST-011",
+    "brandId": "worryfree",
+    "brandName": "无忧链接",
+    "evidenceId": null,
+    "recordKind": "历史文字测速资料",
+    "observedAt": "资料未标注具体测试日",
+    "protocol": "未公开/待核实",
+    "toolOrCondition": "原资料标注非晚高峰文字记录（未附原始截图）",
+    "evidenceStatus": "用户提供资料",
+    "regions": [
+      {
+        "region": "香港",
+        "latencyMs": 23.0,
+        "downloadMbps": 531.0
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 41.0,
+        "downloadMbps": 107.0
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 42.0,
+        "downloadMbps": 418.0
+      },
+      {
+        "region": "日本",
+        "latencyMs": 55.0,
+        "downloadMbps": 147.0
+      },
+      {
+        "region": "美国",
+        "latencyMs": 145.0,
+        "downloadMbps": 17.0
+      }
+    ],
+    "limitations": "属用户提供历史文字记录，非本站独立执行测试，不用于性能排行。"
+  },
+  {
+    "recordId": "HIST-012",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "evidenceId": null,
+    "recordKind": "历史文字测速资料",
+    "observedAt": "资料未标注具体测试日",
+    "protocol": "VLESS",
+    "toolOrCondition": "原资料标注非晚高峰文字记录（未附原始截图）",
+    "evidenceStatus": "用户提供资料",
+    "regions": [
+      {
+        "region": "香港",
+        "latencyMs": 27.0,
+        "downloadMbps": 547.0
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 39.0,
+        "downloadMbps": 135.0
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 42.0,
+        "downloadMbps": 445.0
+      },
+      {
+        "region": "日本",
+        "latencyMs": 57.0,
+        "downloadMbps": 147.0
+      },
+      {
+        "region": "美国",
+        "latencyMs": 143.0,
+        "downloadMbps": 30.0
+      }
+    ],
+    "limitations": "属用户提供历史文字记录，非本站独立执行测试，不用于性能排行。"
+  },
+  {
+    "recordId": "HIST-013",
+    "brandId": "civetnet",
+    "brandName": "灵猫网络",
+    "evidenceId": null,
+    "recordKind": "历史文字测速资料",
+    "observedAt": "资料未标注具体测试日",
+    "protocol": "未公开/待核实",
+    "toolOrCondition": "原资料标注非晚高峰文字记录（未附原始截图）",
+    "evidenceStatus": "用户提供资料",
+    "regions": [
+      {
+        "region": "香港",
+        "latencyMs": 22.0,
+        "downloadMbps": 492.0
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 40.0,
+        "downloadMbps": 109.0
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 46.0,
+        "downloadMbps": 409.0
+      },
+      {
+        "region": "日本",
+        "latencyMs": 57.0,
+        "downloadMbps": 147.0
+      },
+      {
+        "region": "美国",
+        "latencyMs": 164.0,
+        "downloadMbps": 19.0
+      }
+    ],
+    "limitations": "属用户提供历史文字记录，非本站独立执行测试，不用于性能排行。"
+  },
+  {
+    "recordId": "HIST-014",
+    "brandId": "yifanyun",
+    "brandName": "一翻云",
+    "evidenceId": null,
+    "recordKind": "历史文字测速资料",
+    "observedAt": "资料未标注具体测试日",
+    "protocol": "VLESS / Shadowsocks",
+    "toolOrCondition": "原资料标注非晚高峰文字记录（未附原始截图）",
+    "evidenceStatus": "用户提供资料",
+    "regions": [
+      {
+        "region": "香港",
+        "latencyMs": 23.0,
+        "downloadMbps": 477.0
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 40.0,
+        "downloadMbps": 117.0
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 42.0,
+        "downloadMbps": 390.0
+      },
+      {
+        "region": "日本",
+        "latencyMs": 53.0,
+        "downloadMbps": 136.0
+      },
+      {
+        "region": "美国",
+        "latencyMs": 180.0,
+        "downloadMbps": 20.0
+      }
+    ],
+    "limitations": "属用户提供历史文字记录，非本站独立执行测试，不用于性能排行。"
+  },
+  {
+    "recordId": "HIST-015",
+    "brandId": "sogoyun",
+    "brandName": "SOGO云",
+    "evidenceId": null,
+    "recordKind": "历史文字测速资料",
+    "observedAt": "资料未标注具体测试日",
+    "protocol": "VLESS",
+    "toolOrCondition": "原资料标注非晚高峰文字记录（未附原始截图）",
+    "evidenceStatus": "用户提供资料",
+    "regions": [
+      {
+        "region": "香港",
+        "latencyMs": 26.0,
+        "downloadMbps": 488.0
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 39.0,
+        "downloadMbps": 118.0
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 43.0,
+        "downloadMbps": 401.0
+      },
+      {
+        "region": "日本",
+        "latencyMs": 57.0,
+        "downloadMbps": 137.0
+      },
+      {
+        "region": "美国",
+        "latencyMs": 140.0,
+        "downloadMbps": 17.0
+      }
+    ],
+    "limitations": "属用户提供历史文字记录，非本站独立执行测试，不用于性能排行。"
+  },
+  {
+    "recordId": "HIST-016",
+    "brandId": "flashleap",
+    "brandName": "闪跃",
+    "evidenceId": null,
+    "recordKind": "历史文字测速资料",
+    "observedAt": "资料未标注具体测试日",
+    "protocol": "VLESS / Trojan",
+    "toolOrCondition": "原资料标注非晚高峰文字记录（未附原始截图）",
+    "evidenceStatus": "用户提供资料",
+    "regions": [
+      {
+        "region": "香港",
+        "latencyMs": 23.0,
+        "downloadMbps": 548.0
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 38.0,
+        "downloadMbps": 110.0
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 44.0,
+        "downloadMbps": 383.0
+      },
+      {
+        "region": "日本",
+        "latencyMs": 53.0,
+        "downloadMbps": 144.0
+      },
+      {
+        "region": "美国",
+        "latencyMs": 143.0,
+        "downloadMbps": 18.0
+      }
+    ],
+    "limitations": "属用户提供历史文字记录，非本站独立执行测试，不用于性能排行。"
+  },
+  {
+    "recordId": "HIST-017",
+    "brandId": "globalcloud",
+    "brandName": "全球云",
+    "evidenceId": null,
+    "recordKind": "历史文字测速资料",
+    "observedAt": "资料未标注具体测试日",
+    "protocol": "Trojan / Shadowsocks",
+    "toolOrCondition": "原资料标注非晚高峰文字记录（未附原始截图）",
+    "evidenceStatus": "用户提供资料",
+    "regions": [
+      {
+        "region": "香港",
+        "latencyMs": 25.0,
+        "downloadMbps": 489.0
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 37.0,
+        "downloadMbps": 117.0
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 45.0,
+        "downloadMbps": 430.0
+      },
+      {
+        "region": "日本",
+        "latencyMs": 55.0,
+        "downloadMbps": 133.0
+      },
+      {
+        "region": "美国",
+        "latencyMs": 138.0,
+        "downloadMbps": 18.0
+      }
+    ],
+    "limitations": "属用户提供历史文字记录，非本站独立执行测试，不用于性能排行。"
+  }
+]

@@ -1,0 +1,1384 @@
+[
+  {
+    "entityId": "brand:guangsuyun",
+    "type": "Brand",
+    "name": "光速云",
+    "aliases": [
+      "光速云",
+      "guangsuyun"
+    ],
+    "canonicalUrl": "/brands/guangsuyun/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "brand:twilight",
+    "type": "Brand",
+    "name": "暮光加速",
+    "aliases": [
+      "暮光加速",
+      "twilight"
+    ],
+    "canonicalUrl": "/brands/twilight/",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "entityId": "brand:flycat",
+    "type": "Brand",
+    "name": "飞猫云",
+    "aliases": [
+      "飞猫云",
+      "flycat"
+    ],
+    "canonicalUrl": "/brands/flycat/",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "entityId": "brand:breezenet",
+    "type": "Brand",
+    "name": "微风网络",
+    "aliases": [
+      "微风网络",
+      "breezenet"
+    ],
+    "canonicalUrl": "/brands/breezenet/",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "entityId": "brand:dalaoyun",
+    "type": "Brand",
+    "name": "大佬云",
+    "aliases": [
+      "大佬云",
+      "dalaoyun"
+    ],
+    "canonicalUrl": "/brands/dalaoyun/",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "entityId": "brand:xingdaomeng",
+    "type": "Brand",
+    "name": "星岛梦",
+    "aliases": [
+      "星岛梦",
+      "xingdaomeng"
+    ],
+    "canonicalUrl": "/brands/xingdaomeng/",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "entityId": "brand:jilianyun",
+    "type": "Brand",
+    "name": "极连云",
+    "aliases": [
+      "极连云",
+      "jilianyun"
+    ],
+    "canonicalUrl": "/brands/jilianyun/",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "entityId": "brand:speedworld",
+    "type": "Brand",
+    "name": "速界",
+    "aliases": [
+      "速界",
+      "speedworld"
+    ],
+    "canonicalUrl": "/brands/speedworld/",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "entityId": "brand:invisible",
+    "type": "Brand",
+    "name": "隐形人",
+    "aliases": [
+      "隐形人",
+      "invisible"
+    ],
+    "canonicalUrl": "/brands/invisible/",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "entityId": "brand:u1s1",
+    "type": "Brand",
+    "name": "U1S1",
+    "aliases": [
+      "U1S1",
+      "u1s1"
+    ],
+    "canonicalUrl": "/brands/u1s1/",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "entityId": "brand:weitu",
+    "type": "Brand",
+    "name": "唯兔云",
+    "aliases": [
+      "唯兔云",
+      "weitu"
+    ],
+    "canonicalUrl": "/brands/weitu/",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "entityId": "brand:guangnianti",
+    "type": "Brand",
+    "name": "光年梯",
+    "aliases": [
+      "光年梯",
+      "guangnianti"
+    ],
+    "canonicalUrl": "/brands/guangnianti/",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "entityId": "brand:kuaili",
+    "type": "Brand",
+    "name": "快狸",
+    "aliases": [
+      "快狸",
+      "kuaili"
+    ],
+    "canonicalUrl": "/brands/kuaili/",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "entityId": "brand:ermaoyun",
+    "type": "Brand",
+    "name": "二猫云",
+    "aliases": [
+      "二猫云",
+      "ermaoyun"
+    ],
+    "canonicalUrl": "/brands/ermaoyun/",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "entityId": "brand:roxi",
+    "type": "Brand",
+    "name": "Roxi",
+    "aliases": [
+      "Roxi",
+      "roxi"
+    ],
+    "canonicalUrl": "/brands/roxi/",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "entityId": "brand:xiaoming-cloud",
+    "type": "Brand",
+    "name": "小明 Cloud",
+    "aliases": [
+      "小明 Cloud",
+      "xiaoming-cloud"
+    ],
+    "canonicalUrl": "/brands/xiaoming-cloud/",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "entityId": "brand:worryfree",
+    "type": "Brand",
+    "name": "无忧链接",
+    "aliases": [
+      "无忧链接",
+      "worryfree"
+    ],
+    "canonicalUrl": "/brands/worryfree/",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "entityId": "brand:firefly",
+    "type": "Brand",
+    "name": "Firefly",
+    "aliases": [
+      "Firefly",
+      "firefly"
+    ],
+    "canonicalUrl": "/brands/firefly/",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "entityId": "brand:yuzoucloud",
+    "type": "Brand",
+    "name": "宇宙云",
+    "aliases": [
+      "宇宙云",
+      "yuzoucloud"
+    ],
+    "canonicalUrl": "/brands/yuzoucloud/",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "entityId": "brand:civetnet",
+    "type": "Brand",
+    "name": "灵猫网络",
+    "aliases": [
+      "灵猫网络",
+      "civetnet"
+    ],
+    "canonicalUrl": "/brands/civetnet/",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "entityId": "brand:yifanyun",
+    "type": "Brand",
+    "name": "一翻云",
+    "aliases": [
+      "一翻云",
+      "yifanyun"
+    ],
+    "canonicalUrl": "/brands/yifanyun/",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "entityId": "brand:sogoyun",
+    "type": "Brand",
+    "name": "SOGO云",
+    "aliases": [
+      "SOGO云",
+      "sogoyun"
+    ],
+    "canonicalUrl": "/brands/sogoyun/",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "entityId": "brand:kexinyun",
+    "type": "Brand",
+    "name": "可信云",
+    "aliases": [
+      "可信云",
+      "kexinyun"
+    ],
+    "canonicalUrl": "/brands/kexinyun/",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "entityId": "brand:flashleap",
+    "type": "Brand",
+    "name": "闪跃",
+    "aliases": [
+      "闪跃",
+      "flashleap"
+    ],
+    "canonicalUrl": "/brands/flashleap/",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "entityId": "brand:globalcloud",
+    "type": "Brand",
+    "name": "全球云",
+    "aliases": [
+      "全球云",
+      "globalcloud"
+    ],
+    "canonicalUrl": "/brands/globalcloud/",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "entityId": "brand:shandianshu",
+    "type": "Brand",
+    "name": "闪电鼠",
+    "aliases": [
+      "闪电鼠",
+      "shandianshu"
+    ],
+    "canonicalUrl": "/brands/shandianshu/",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "entityId": "brand:yunjiexian",
+    "type": "Brand",
+    "name": "云界线",
+    "aliases": [
+      "云界线",
+      "yunjiexian"
+    ],
+    "canonicalUrl": "/brands/yunjiexian/",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "entityId": "brand:liulianyun",
+    "type": "Brand",
+    "name": "榴莲云",
+    "aliases": [
+      "榴莲云",
+      "liulianyun"
+    ],
+    "canonicalUrl": "/brands/liulianyun/",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "entityId": "brand:shenxing",
+    "type": "Brand",
+    "name": "神行加速",
+    "aliases": [
+      "神行加速",
+      "shenxing"
+    ],
+    "canonicalUrl": "/brands/shenxing/",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "entityId": "brand:huanqiuti",
+    "type": "Brand",
+    "name": "环球梯",
+    "aliases": [
+      "环球梯",
+      "huanqiuti"
+    ],
+    "canonicalUrl": "/brands/huanqiuti/",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "entityId": "brand:tiziyun",
+    "type": "Brand",
+    "name": "梯子云",
+    "aliases": [
+      "梯子云",
+      "tiziyun"
+    ],
+    "canonicalUrl": "/brands/tiziyun/",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "entityId": "brand:lingdongcloud",
+    "type": "Brand",
+    "name": "灵动云",
+    "aliases": [
+      "灵动云",
+      "lingdongcloud"
+    ],
+    "canonicalUrl": "/brands/lingdongcloud/",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "entityId": "brand:wavenet",
+    "type": "Brand",
+    "name": "浪网",
+    "aliases": [
+      "浪网",
+      "wavenet"
+    ],
+    "canonicalUrl": "/brands/wavenet/",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "entityId": "brand:edgenova",
+    "type": "Brand",
+    "name": "边缘节点",
+    "aliases": [
+      "边缘节点",
+      "edgenova"
+    ],
+    "canonicalUrl": "/brands/edgenova/",
+    "evidenceStatus": "用户提供资料"
+  },
+  {
+    "entityId": "client:clash-verge-rev",
+    "type": "Client",
+    "name": "Clash Verge Rev",
+    "aliases": [
+      "Clash Verge Rev",
+      "clash-verge-rev"
+    ],
+    "canonicalUrl": "/clients/clash-verge-rev/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "client:v2rayn",
+    "type": "Client",
+    "name": "v2rayN",
+    "aliases": [
+      "v2rayN",
+      "v2rayn"
+    ],
+    "canonicalUrl": "/clients/v2rayn/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "client:flclash",
+    "type": "Client",
+    "name": "FlClash",
+    "aliases": [
+      "FlClash",
+      "flclash"
+    ],
+    "canonicalUrl": "/clients/flclash/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "client:clash-nyanpasu",
+    "type": "Client",
+    "name": "Clash Nyanpasu",
+    "aliases": [
+      "Clash Nyanpasu",
+      "clash-nyanpasu"
+    ],
+    "canonicalUrl": "/clients/clash-nyanpasu/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "client:hiddify",
+    "type": "Client",
+    "name": "Hiddify、Hiddify App",
+    "aliases": [
+      "Hiddify、Hiddify App",
+      "hiddify"
+    ],
+    "canonicalUrl": "/clients/hiddify/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "client:karing",
+    "type": "Client",
+    "name": "Karing",
+    "aliases": [
+      "Karing",
+      "karing"
+    ],
+    "canonicalUrl": "/clients/karing/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "client:clash-mi",
+    "type": "Client",
+    "name": "Clash Mi",
+    "aliases": [
+      "Clash Mi",
+      "clash-mi"
+    ],
+    "canonicalUrl": "/clients/clash-mi/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "client:clash-party",
+    "type": "Client",
+    "name": "Mihomo Party、Clash Party",
+    "aliases": [
+      "Mihomo Party、Clash Party",
+      "clash-party"
+    ],
+    "canonicalUrl": "/clients/clash-party/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "client:v2rayng",
+    "type": "Client",
+    "name": "v2rayNG",
+    "aliases": [
+      "v2rayNG",
+      "v2rayng"
+    ],
+    "canonicalUrl": "/clients/v2rayng/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "client:clash-meta-for-android",
+    "type": "Client",
+    "name": "Clash Meta for Android、CMFA",
+    "aliases": [
+      "Clash Meta for Android、CMFA",
+      "clash-meta-for-android"
+    ],
+    "canonicalUrl": "/clients/clash-meta-for-android/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "client:nekobox-android",
+    "type": "Client",
+    "name": "NekoBox for Android、NekoBox",
+    "aliases": [
+      "NekoBox for Android、NekoBox",
+      "nekobox-android"
+    ],
+    "canonicalUrl": "/clients/nekobox-android/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "client:sing-box-android",
+    "type": "Client",
+    "name": "SFA、sing-box for Android",
+    "aliases": [
+      "SFA、sing-box for Android",
+      "sing-box-android"
+    ],
+    "canonicalUrl": "/clients/sing-box-android/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "client:shadowrocket",
+    "type": "Client",
+    "name": "Shadowrocket、小火箭",
+    "aliases": [
+      "Shadowrocket、小火箭",
+      "shadowrocket"
+    ],
+    "canonicalUrl": "/clients/shadowrocket/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "client:stash",
+    "type": "Client",
+    "name": "Stash",
+    "aliases": [
+      "Stash",
+      "stash"
+    ],
+    "canonicalUrl": "/clients/stash/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "client:quantumult-x",
+    "type": "Client",
+    "name": "Quantumult X、圈X、圈 X",
+    "aliases": [
+      "Quantumult X、圈X、圈 X",
+      "quantumult-x"
+    ],
+    "canonicalUrl": "/clients/quantumult-x/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "client:surge-ios",
+    "type": "Client",
+    "name": "Surge 5、Surge iOS",
+    "aliases": [
+      "Surge 5、Surge iOS",
+      "surge-ios"
+    ],
+    "canonicalUrl": "/clients/surge-ios/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "client:sing-box-ios",
+    "type": "Client",
+    "name": "SFI、sing-box（SFI）",
+    "aliases": [
+      "SFI、sing-box（SFI）",
+      "sing-box-ios"
+    ],
+    "canonicalUrl": "/clients/sing-box-ios/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "client:streisand",
+    "type": "Client",
+    "name": "Streisand",
+    "aliases": [
+      "Streisand",
+      "streisand"
+    ],
+    "canonicalUrl": "/clients/streisand/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "client:potatso",
+    "type": "Client",
+    "name": "Potatso",
+    "aliases": [
+      "Potatso",
+      "potatso"
+    ],
+    "canonicalUrl": "/clients/potatso/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "client:oneclick",
+    "type": "Client",
+    "name": "OneClick",
+    "aliases": [
+      "OneClick",
+      "oneclick"
+    ],
+    "canonicalUrl": "/clients/oneclick/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "client:surge-mac",
+    "type": "Client",
+    "name": "Surge Mac",
+    "aliases": [
+      "Surge Mac",
+      "surge-mac"
+    ],
+    "canonicalUrl": "/clients/surge-mac/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "client:sing-box-macos",
+    "type": "Client",
+    "name": "SFM、sing-box for macOS",
+    "aliases": [
+      "SFM、sing-box for macOS",
+      "sing-box-macos"
+    ],
+    "canonicalUrl": "/clients/sing-box-macos/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "client:v2raya",
+    "type": "Client",
+    "name": "v2rayA",
+    "aliases": [
+      "v2rayA",
+      "v2raya"
+    ],
+    "canonicalUrl": "/clients/v2raya/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "client:sing-box-desktop",
+    "type": "Client",
+    "name": "sing-box for Desktop、SFW、SFL（名称按发行版核实）",
+    "aliases": [
+      "sing-box for Desktop、SFW、SFL（名称按发行版核实）",
+      "sing-box-desktop"
+    ],
+    "canonicalUrl": "/clients/sing-box-desktop/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "client:openclash",
+    "type": "Client",
+    "name": "OpenClash",
+    "aliases": [
+      "OpenClash",
+      "openclash"
+    ],
+    "canonicalUrl": "/clients/openclash/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "client:passwall2",
+    "type": "Client",
+    "name": "PassWall2、luci-app-passwall2",
+    "aliases": [
+      "PassWall2、luci-app-passwall2",
+      "passwall2"
+    ],
+    "canonicalUrl": "/clients/passwall2/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "client:nikki",
+    "type": "Client",
+    "name": "Nikki、luci-app-nikki",
+    "aliases": [
+      "Nikki、luci-app-nikki",
+      "nikki"
+    ],
+    "canonicalUrl": "/clients/nikki/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "client:homeproxy",
+    "type": "Client",
+    "name": "HomeProxy",
+    "aliases": [
+      "HomeProxy",
+      "homeproxy"
+    ],
+    "canonicalUrl": "/clients/homeproxy/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "proto:vless",
+    "type": "Protocol",
+    "name": "VLESS",
+    "aliases": [
+      "VLESS"
+    ],
+    "canonicalUrl": "/wiki/vless/",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "entityId": "proto:trojan",
+    "type": "Protocol",
+    "name": "Trojan",
+    "aliases": [
+      "Trojan"
+    ],
+    "canonicalUrl": "/wiki/trojan/",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "entityId": "proto:shadowsocks",
+    "type": "Protocol",
+    "name": "Shadowsocks",
+    "aliases": [
+      "Shadowsocks"
+    ],
+    "canonicalUrl": "/wiki/shadowsocks/",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "entityId": "proto:hysteria2",
+    "type": "Protocol",
+    "name": "Hysteria 2",
+    "aliases": [
+      "Hysteria 2"
+    ],
+    "canonicalUrl": "/wiki/hysteria2/",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "entityId": "proto:anytls",
+    "type": "Protocol",
+    "name": "AnyTLS",
+    "aliases": [
+      "AnyTLS"
+    ],
+    "canonicalUrl": "/wiki/vless/",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "entityId": "net:net-iepl",
+    "type": "NetworkLine",
+    "name": "IEPL 国际以太网专线",
+    "aliases": [
+      "IEPL 国际以太网专线"
+    ],
+    "canonicalUrl": "/wiki/iepl-vs-iplc/",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "entityId": "net:net-iplc",
+    "type": "NetworkLine",
+    "name": "IPLC 国际私用出租线路",
+    "aliases": [
+      "IPLC 国际私用出租线路"
+    ],
+    "canonicalUrl": "/wiki/iepl-vs-iplc/",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "entityId": "net:net-bgp",
+    "type": "NetworkLine",
+    "name": "BGP 多线中转",
+    "aliases": [
+      "BGP 多线中转"
+    ],
+    "canonicalUrl": "/wiki/bgp-transit/",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "entityId": "net:net-native-ip",
+    "type": "NetworkLine",
+    "name": "原生 IP 与家宽/住宅 IP",
+    "aliases": [
+      "原生 IP 与家宽/住宅 IP"
+    ],
+    "canonicalUrl": "/wiki/native-ip/",
+    "evidenceStatus": "编辑计算或分析"
+  },
+  {
+    "entityId": "ai:ai-chatgpt",
+    "type": "AITool",
+    "name": "ChatGPT",
+    "aliases": [
+      "ChatGPT"
+    ],
+    "canonicalUrl": "/resources/ai-tools/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "ai:ai-claude",
+    "type": "AITool",
+    "name": "Claude",
+    "aliases": [
+      "Claude"
+    ],
+    "canonicalUrl": "/resources/ai-tools/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "ai:ai-gemini",
+    "type": "AITool",
+    "name": "Gemini",
+    "aliases": [
+      "Gemini"
+    ],
+    "canonicalUrl": "/resources/ai-tools/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "ai:ai-grok",
+    "type": "AITool",
+    "name": "Grok",
+    "aliases": [
+      "Grok"
+    ],
+    "canonicalUrl": "/resources/ai-tools/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "ai:ai-deepseek",
+    "type": "AITool",
+    "name": "DeepSeek",
+    "aliases": [
+      "DeepSeek"
+    ],
+    "canonicalUrl": "/resources/ai-tools/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "ai:ai-kimi",
+    "type": "AITool",
+    "name": "Kimi",
+    "aliases": [
+      "Kimi"
+    ],
+    "canonicalUrl": "/resources/ai-tools/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "ai:ai-qwen",
+    "type": "AITool",
+    "name": "千问（Qwen）",
+    "aliases": [
+      "千问（Qwen）"
+    ],
+    "canonicalUrl": "/resources/ai-tools/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "ai:ai-doubao",
+    "type": "AITool",
+    "name": "豆包",
+    "aliases": [
+      "豆包"
+    ],
+    "canonicalUrl": "/resources/ai-tools/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "ai:ai-yuanbao",
+    "type": "AITool",
+    "name": "腾讯元宝",
+    "aliases": [
+      "腾讯元宝"
+    ],
+    "canonicalUrl": "/resources/ai-tools/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "ai:ai-microsoft-copilot",
+    "type": "AITool",
+    "name": "Microsoft Copilot",
+    "aliases": [
+      "Microsoft Copilot"
+    ],
+    "canonicalUrl": "/resources/ai-tools/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "ai:ai-codex",
+    "type": "AITool",
+    "name": "OpenAI Codex",
+    "aliases": [
+      "OpenAI Codex"
+    ],
+    "canonicalUrl": "/resources/ai-tools/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "ai:ai-antigravity",
+    "type": "AITool",
+    "name": "Google Antigravity",
+    "aliases": [
+      "Google Antigravity"
+    ],
+    "canonicalUrl": "/resources/ai-tools/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "ai:ai-claude-code",
+    "type": "AITool",
+    "name": "Claude Code",
+    "aliases": [
+      "Claude Code"
+    ],
+    "canonicalUrl": "/resources/ai-tools/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "ai:ai-cursor",
+    "type": "AITool",
+    "name": "Cursor",
+    "aliases": [
+      "Cursor"
+    ],
+    "canonicalUrl": "/resources/ai-tools/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "ai:ai-github-copilot",
+    "type": "AITool",
+    "name": "GitHub Copilot",
+    "aliases": [
+      "GitHub Copilot"
+    ],
+    "canonicalUrl": "/resources/ai-tools/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "ai:ai-devin-desktop",
+    "type": "AITool",
+    "name": "Devin Desktop（原Windsurf）",
+    "aliases": [
+      "Devin Desktop（原Windsurf）"
+    ],
+    "canonicalUrl": "/resources/ai-tools/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "ai:ai-google-ai-studio",
+    "type": "AITool",
+    "name": "Google AI Studio",
+    "aliases": [
+      "Google AI Studio"
+    ],
+    "canonicalUrl": "/resources/ai-tools/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "ai:ai-perplexity",
+    "type": "AITool",
+    "name": "Perplexity",
+    "aliases": [
+      "Perplexity"
+    ],
+    "canonicalUrl": "/resources/ai-tools/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "ai:ai-notebooklm",
+    "type": "AITool",
+    "name": "Gemini Notebook（原NotebookLM）",
+    "aliases": [
+      "Gemini Notebook（原NotebookLM）"
+    ],
+    "canonicalUrl": "/resources/ai-tools/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "ai:ai-elicit",
+    "type": "AITool",
+    "name": "Elicit",
+    "aliases": [
+      "Elicit"
+    ],
+    "canonicalUrl": "/resources/ai-tools/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "ai:ai-consensus",
+    "type": "AITool",
+    "name": "Consensus",
+    "aliases": [
+      "Consensus"
+    ],
+    "canonicalUrl": "/resources/ai-tools/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "ai:ai-notion-ai",
+    "type": "AITool",
+    "name": "Notion AI",
+    "aliases": [
+      "Notion AI"
+    ],
+    "canonicalUrl": "/resources/ai-tools/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "ai:ai-gamma",
+    "type": "AITool",
+    "name": "Gamma",
+    "aliases": [
+      "Gamma"
+    ],
+    "canonicalUrl": "/resources/ai-tools/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "ai:ai-deepl",
+    "type": "AITool",
+    "name": "DeepL",
+    "aliases": [
+      "DeepL"
+    ],
+    "canonicalUrl": "/resources/ai-tools/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "ai:ai-grammarly",
+    "type": "AITool",
+    "name": "Grammarly",
+    "aliases": [
+      "Grammarly"
+    ],
+    "canonicalUrl": "/resources/ai-tools/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "ai:ai-ollama",
+    "type": "AITool",
+    "name": "Ollama",
+    "aliases": [
+      "Ollama"
+    ],
+    "canonicalUrl": "/resources/ai-tools/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "ai:ai-lm-studio",
+    "type": "AITool",
+    "name": "LM Studio",
+    "aliases": [
+      "LM Studio"
+    ],
+    "canonicalUrl": "/resources/ai-tools/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "ai:ai-hugging-face",
+    "type": "AITool",
+    "name": "Hugging Face",
+    "aliases": [
+      "Hugging Face"
+    ],
+    "canonicalUrl": "/resources/ai-tools/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "ai:ai-openrouter",
+    "type": "AITool",
+    "name": "OpenRouter",
+    "aliases": [
+      "OpenRouter"
+    ],
+    "canonicalUrl": "/resources/ai-tools/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "ai:ai-dify",
+    "type": "AITool",
+    "name": "Dify",
+    "aliases": [
+      "Dify"
+    ],
+    "canonicalUrl": "/resources/ai-tools/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "ai:ai-n8n",
+    "type": "AITool",
+    "name": "n8n",
+    "aliases": [
+      "n8n"
+    ],
+    "canonicalUrl": "/resources/ai-tools/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "res:fr-001",
+    "type": "Resource",
+    "name": "Cloudflare Speed Test",
+    "aliases": [
+      "Cloudflare Speed Test"
+    ],
+    "canonicalUrl": "/resources/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "res:fr-002",
+    "type": "Resource",
+    "name": "FAST.com",
+    "aliases": [
+      "FAST.com"
+    ],
+    "canonicalUrl": "/resources/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "res:fr-003",
+    "type": "Resource",
+    "name": "Google Public DNS",
+    "aliases": [
+      "Google Public DNS"
+    ],
+    "canonicalUrl": "/resources/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "res:fr-004",
+    "type": "Resource",
+    "name": "RIPEstat",
+    "aliases": [
+      "RIPEstat"
+    ],
+    "canonicalUrl": "/resources/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "res:fr-005",
+    "type": "Resource",
+    "name": "Proton VPN Free",
+    "aliases": [
+      "Proton VPN Free"
+    ],
+    "canonicalUrl": "/resources/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "res:fr-006",
+    "type": "Resource",
+    "name": "Windscribe Free",
+    "aliases": [
+      "Windscribe Free"
+    ],
+    "canonicalUrl": "/resources/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "res:fr-007",
+    "type": "Resource",
+    "name": "Google Search Console",
+    "aliases": [
+      "Google Search Console"
+    ],
+    "canonicalUrl": "/resources/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "res:fr-008",
+    "type": "Resource",
+    "name": "Bing Webmaster Tools",
+    "aliases": [
+      "Bing Webmaster Tools"
+    ],
+    "canonicalUrl": "/resources/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "res:fr-009",
+    "type": "Resource",
+    "name": "PageSpeed Insights",
+    "aliases": [
+      "PageSpeed Insights"
+    ],
+    "canonicalUrl": "/resources/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "res:fr-010",
+    "type": "Resource",
+    "name": "Rich Results Test",
+    "aliases": [
+      "Rich Results Test"
+    ],
+    "canonicalUrl": "/resources/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "res:fr-011",
+    "type": "Resource",
+    "name": "Schema Markup Validator",
+    "aliases": [
+      "Schema Markup Validator"
+    ],
+    "canonicalUrl": "/resources/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "res:fr-012",
+    "type": "Resource",
+    "name": "W3C Markup Validator",
+    "aliases": [
+      "W3C Markup Validator"
+    ],
+    "canonicalUrl": "/resources/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "res:fr-013",
+    "type": "Resource",
+    "name": "GitHub",
+    "aliases": [
+      "GitHub"
+    ],
+    "canonicalUrl": "/resources/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "res:fr-014",
+    "type": "Resource",
+    "name": "GitHub Pages",
+    "aliases": [
+      "GitHub Pages"
+    ],
+    "canonicalUrl": "/resources/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "res:fr-015",
+    "type": "Resource",
+    "name": "Cloudflare Pages",
+    "aliases": [
+      "Cloudflare Pages"
+    ],
+    "canonicalUrl": "/resources/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "res:fr-016",
+    "type": "Resource",
+    "name": "Astro",
+    "aliases": [
+      "Astro"
+    ],
+    "canonicalUrl": "/resources/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "res:fr-017",
+    "type": "Resource",
+    "name": "VitePress",
+    "aliases": [
+      "VitePress"
+    ],
+    "canonicalUrl": "/resources/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "res:fr-018",
+    "type": "Resource",
+    "name": "Pagefind",
+    "aliases": [
+      "Pagefind"
+    ],
+    "canonicalUrl": "/resources/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "res:fr-031",
+    "type": "Resource",
+    "name": "7-Zip",
+    "aliases": [
+      "7-Zip"
+    ],
+    "canonicalUrl": "/resources/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "res:fr-032",
+    "type": "Resource",
+    "name": "VLC media player",
+    "aliases": [
+      "VLC media player"
+    ],
+    "canonicalUrl": "/resources/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "res:fr-033",
+    "type": "Resource",
+    "name": "OBS Studio",
+    "aliases": [
+      "OBS Studio"
+    ],
+    "canonicalUrl": "/resources/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "res:fr-034",
+    "type": "Resource",
+    "name": "GIMP",
+    "aliases": [
+      "GIMP"
+    ],
+    "canonicalUrl": "/resources/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "res:fr-035",
+    "type": "Resource",
+    "name": "Inkscape",
+    "aliases": [
+      "Inkscape"
+    ],
+    "canonicalUrl": "/resources/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "res:fr-036",
+    "type": "Resource",
+    "name": "Audacity",
+    "aliases": [
+      "Audacity"
+    ],
+    "canonicalUrl": "/resources/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "res:fr-043",
+    "type": "Resource",
+    "name": "ChatGPT Free",
+    "aliases": [
+      "ChatGPT Free"
+    ],
+    "canonicalUrl": "/resources/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "res:fr-044",
+    "type": "Resource",
+    "name": "Claude Free",
+    "aliases": [
+      "Claude Free"
+    ],
+    "canonicalUrl": "/resources/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "res:fr-045",
+    "type": "Resource",
+    "name": "Gemini",
+    "aliases": [
+      "Gemini"
+    ],
+    "canonicalUrl": "/resources/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "res:fr-046",
+    "type": "Resource",
+    "name": "Perplexity",
+    "aliases": [
+      "Perplexity"
+    ],
+    "canonicalUrl": "/resources/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "res:fr-047",
+    "type": "Resource",
+    "name": "Ollama",
+    "aliases": [
+      "Ollama"
+    ],
+    "canonicalUrl": "/resources/",
+    "evidenceStatus": "品牌公开资料"
+  },
+  {
+    "entityId": "res:fr-048",
+    "type": "Resource",
+    "name": "LM Studio",
+    "aliases": [
+      "LM Studio"
+    ],
+    "canonicalUrl": "/resources/",
+    "evidenceStatus": "品牌公开资料"
+  }
+]

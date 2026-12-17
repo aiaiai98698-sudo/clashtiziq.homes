@@ -1,0 +1,14 @@
+[
+  {
+    "conflictId": "CF-001",
+    "brandId": "guangsuyun",
+    "brandName": "光速云",
+    "field": "套餐档位数量与月付中档套餐",
+    "authoritativeValue": "4档（极速版 ¥25/月 168GB、定制版 ¥680/月 500GB、轻量版 ¥99/年 69GB/月、致敬斯诺克147永久套餐 ¥147/次 247GB）",
+    "authoritativeSource": "主推光速云品牌信息.txt",
+    "conflictingValue": "7档（另列流光版 ¥34/月 268GB、量子版 ¥68/月 568GB、无界版 ¥138/月 900GB）",
+    "conflictingSource": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "resolution": "按项目总控要求，正式页面与套餐表以专用品牌文件 4 档为准，品牌总表中其余 3 档记为待核实历史/候选记录，不直接列为当前在售套餐。",
+    "status": "已按专项资料采用"
+  }
+]

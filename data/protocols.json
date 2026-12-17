@@ -1,0 +1,117 @@
+[
+  {
+    "id": "proto-vless",
+    "name": "VLESS",
+    "slug": "vless",
+    "category": "现代轻量传输协议",
+    "summary": "VLESS 是 Xray/sing-box/Mihomo 生态广泛支持的无状态轻量代理协议，通常搭配 TLS 或 REALITY 使用，减少双重加密开销。",
+    "characteristics": [
+      "无内置加密，依赖外层 TLS/REALITY 保障传输安全",
+      "头部开销低，适合高吞吐与移动网络环境",
+      "广泛受 Mihomo、sing-box、Xray 与 Shadowrocket 支持"
+    ],
+    "typicalClients": [
+      "Clash Verge Rev",
+      "FlClash",
+      "v2rayN",
+      "v2rayNG",
+      "Shadowrocket",
+      "sing-box"
+    ],
+    "limitations": [
+      "旧版 Clash 原版内核不支持 VLESS，必须使用 Mihomo（Clash Meta）或 sing-box 内核"
+    ],
+    "canonicalUrl": "/wiki/vless/"
+  },
+  {
+    "id": "proto-trojan",
+    "name": "Trojan",
+    "slug": "trojan",
+    "category": "TLS 伪装协议",
+    "summary": "Trojan 直接运行于标准 HTTPS/TLS 通道之上，通过密码鉴权区分正常流量与代理流量，特征贴近常见网页访问。",
+    "characteristics": [
+      "基于标准 TLS 握手，兼容性极广",
+      "在几乎所有现代 Clash / Shadowrocket / Stash / v2rayN 客户端均可用",
+      "部署与运维相对成熟"
+    ],
+    "typicalClients": [
+      "Clash Verge Rev",
+      "Stash",
+      "Shadowrocket",
+      "v2rayN",
+      "OpenClash"
+    ],
+    "limitations": [
+      "对服务器证书与 TLS 指纹配置敏感，且高丢包弱网下 TCP 队头阻塞较明显"
+    ],
+    "canonicalUrl": "/wiki/trojan/"
+  },
+  {
+    "id": "proto-shadowsocks",
+    "name": "Shadowsocks",
+    "slug": "shadowsocks",
+    "category": "轻量加密代理协议",
+    "summary": "Shadowsocks（SS / SS-2022）是历史悠久且极其轻量的加密代理协议，在专线中转架构下仍被大量机场采用。",
+    "characteristics": [
+      "客户端覆盖率最高，计算资源占用极低",
+      "搭配 IEPL/IPLC 专线隧道时延迟与吞吐效率表现均衡",
+      "SS-2022 进一步增强防重放与安全性"
+    ],
+    "typicalClients": [
+      "Clash Verge Rev",
+      "FlClash",
+      "Shadowrocket",
+      "Stash",
+      "Quantumult X",
+      "OpenClash"
+    ],
+    "limitations": [
+      "公网直连环境下抗检测能力较弱，通常依赖中转或内网专线入口承载"
+    ],
+    "canonicalUrl": "/wiki/shadowsocks/"
+  },
+  {
+    "id": "proto-hysteria2",
+    "name": "Hysteria 2",
+    "slug": "hysteria2",
+    "category": "基于 QUIC 的高速协议",
+    "summary": "Hysteria 2 基于 UDP/QUIC 与定制拥塞控制，专为高丢包、跨洲际长距离网络链路优化吞吐能力。",
+    "characteristics": [
+      "基于 UDP/QUIC，绕开 TCP 队头阻塞",
+      "在高丢包跨境链路中能显著拉升可用带宽",
+      "支持伪装 HTTP/3 流量"
+    ],
+    "typicalClients": [
+      "Clash Verge Rev",
+      "FlClash",
+      "Hiddify",
+      "Karing",
+      "Shadowrocket",
+      "sing-box"
+    ],
+    "limitations": [
+      "在部分严格限制或 QoS 限速 UDP 的校园网/企业网环境下可能出现断流或降速"
+    ],
+    "canonicalUrl": "/wiki/hysteria2/"
+  },
+  {
+    "id": "proto-anytls",
+    "name": "AnyTLS",
+    "slug": "anytls",
+    "category": "新型 TLS 填充传输协议",
+    "summary": "AnyTLS 是面向缓解 TLS-in-TLS 指纹与数据包长度特征的新型代理协议，部分品牌专线节点已开始试点部署。",
+    "characteristics": [
+      "针对嵌套 TLS 流量长度特征做填充混淆",
+      "适合与专线及高版本 Mihomo/sing-box 内核配合"
+    ],
+    "typicalClients": [
+      "Clash Verge Rev（新版 Mihomo）",
+      "FlClash",
+      "sing-box"
+    ],
+    "limitations": [
+      "老旧客户端普遍不支持，导入前需确认本地内核版本"
+    ],
+    "canonicalUrl": "/wiki/vless/"
+  }
+]

@@ -1,0 +1,141 @@
+{
+  "version": "V6.0",
+  "checkedAt": "2026-12-17",
+  "mandatoryFailedPages": 0,
+  "optionalGrowthQueueCount": 19,
+  "items": [
+    {
+      "url": "/brands/civetnet/",
+      "tier": "B/C-ordinary-brand",
+      "currentHtmlHanzi": 2394,
+      "status": "optional-growth-candidate",
+      "reason": "普通品牌简明档案已满足当前数据真实性要求，可按上线后 GSC 曝光词渐进扩充至 A 级深评"
+    },
+    {
+      "url": "/brands/edgenova/",
+      "tier": "B/C-ordinary-brand",
+      "currentHtmlHanzi": 2327,
+      "status": "optional-growth-candidate",
+      "reason": "普通品牌简明档案已满足当前数据真实性要求，可按上线后 GSC 曝光词渐进扩充至 A 级深评"
+    },
+    {
+      "url": "/brands/firefly/",
+      "tier": "B/C-ordinary-brand",
+      "currentHtmlHanzi": 2361,
+      "status": "optional-growth-candidate",
+      "reason": "普通品牌简明档案已满足当前数据真实性要求，可按上线后 GSC 曝光词渐进扩充至 A 级深评"
+    },
+    {
+      "url": "/brands/flashleap/",
+      "tier": "B/C-ordinary-brand",
+      "currentHtmlHanzi": 2269,
+      "status": "optional-growth-candidate",
+      "reason": "普通品牌简明档案已满足当前数据真实性要求，可按上线后 GSC 曝光词渐进扩充至 A 级深评"
+    },
+    {
+      "url": "/brands/globalcloud/",
+      "tier": "B/C-ordinary-brand",
+      "currentHtmlHanzi": 2340,
+      "status": "optional-growth-candidate",
+      "reason": "普通品牌简明档案已满足当前数据真实性要求，可按上线后 GSC 曝光词渐进扩充至 A 级深评"
+    },
+    {
+      "url": "/brands/huanqiuti/",
+      "tier": "B/C-ordinary-brand",
+      "currentHtmlHanzi": 2102,
+      "status": "optional-growth-candidate",
+      "reason": "普通品牌简明档案已满足当前数据真实性要求，可按上线后 GSC 曝光词渐进扩充至 A 级深评"
+    },
+    {
+      "url": "/brands/kexinyun/",
+      "tier": "B/C-ordinary-brand",
+      "currentHtmlHanzi": 2002,
+      "status": "optional-growth-candidate",
+      "reason": "普通品牌简明档案已满足当前数据真实性要求，可按上线后 GSC 曝光词渐进扩充至 A 级深评"
+    },
+    {
+      "url": "/brands/lingdongcloud/",
+      "tier": "B/C-ordinary-brand",
+      "currentHtmlHanzi": 2537,
+      "status": "optional-growth-candidate",
+      "reason": "普通品牌简明档案已满足当前数据真实性要求，可按上线后 GSC 曝光词渐进扩充至 A 级深评"
+    },
+    {
+      "url": "/brands/liulianyun/",
+      "tier": "B/C-ordinary-brand",
+      "currentHtmlHanzi": 2107,
+      "status": "optional-growth-candidate",
+      "reason": "普通品牌简明档案已满足当前数据真实性要求，可按上线后 GSC 曝光词渐进扩充至 A 级深评"
+    },
+    {
+      "url": "/brands/shandianshu/",
+      "tier": "B/C-ordinary-brand",
+      "currentHtmlHanzi": 2091,
+      "status": "optional-growth-candidate",
+      "reason": "普通品牌简明档案已满足当前数据真实性要求，可按上线后 GSC 曝光词渐进扩充至 A 级深评"
+    },
+    {
+      "url": "/brands/shenxing/",
+      "tier": "B/C-ordinary-brand",
+      "currentHtmlHanzi": 2113,
+      "status": "optional-growth-candidate",
+      "reason": "普通品牌简明档案已满足当前数据真实性要求，可按上线后 GSC 曝光词渐进扩充至 A 级深评"
+    },
+    {
+      "url": "/brands/sogoyun/",
+      "tier": "B/C-ordinary-brand",
+      "currentHtmlHanzi": 2299,
+      "status": "optional-growth-candidate",
+      "reason": "普通品牌简明档案已满足当前数据真实性要求，可按上线后 GSC 曝光词渐进扩充至 A 级深评"
+    },
+    {
+      "url": "/brands/tiziyun/",
+      "tier": "B/C-ordinary-brand",
+      "currentHtmlHanzi": 2131,
+      "status": "optional-growth-candidate",
+      "reason": "普通品牌简明档案已满足当前数据真实性要求，可按上线后 GSC 曝光词渐进扩充至 A 级深评"
+    },
+    {
+      "url": "/brands/wavenet/",
+      "tier": "B/C-ordinary-brand",
+      "currentHtmlHanzi": 2430,
+      "status": "optional-growth-candidate",
+      "reason": "普通品牌简明档案已满足当前数据真实性要求，可按上线后 GSC 曝光词渐进扩充至 A 级深评"
+    },
+    {
+      "url": "/brands/worryfree/",
+      "tier": "B/C-ordinary-brand",
+      "currentHtmlHanzi": 2512,
+      "status": "optional-growth-candidate",
+      "reason": "普通品牌简明档案已满足当前数据真实性要求，可按上线后 GSC 曝光词渐进扩充至 A 级深评"
+    },
+    {
+      "url": "/brands/xiaoming-cloud/",
+      "tier": "B/C-ordinary-brand",
+      "currentHtmlHanzi": 2225,
+      "status": "optional-growth-candidate",
+      "reason": "普通品牌简明档案已满足当前数据真实性要求，可按上线后 GSC 曝光词渐进扩充至 A 级深评"
+    },
+    {
+      "url": "/brands/yifanyun/",
+      "tier": "B/C-ordinary-brand",
+      "currentHtmlHanzi": 2287,
+      "status": "optional-growth-candidate",
+      "reason": "普通品牌简明档案已满足当前数据真实性要求，可按上线后 GSC 曝光词渐进扩充至 A 级深评"
+    },
+    {
+      "url": "/brands/yunjiexian/",
+      "tier": "B/C-ordinary-brand",
+      "currentHtmlHanzi": 2113,
+      "status": "optional-growth-candidate",
+      "reason": "普通品牌简明档案已满足当前数据真实性要求，可按上线后 GSC 曝光词渐进扩充至 A 级深评"
+    },
+    {
+      "url": "/brands/yuzoucloud/",
+      "tier": "B/C-ordinary-brand",
+      "currentHtmlHanzi": 2122,
+      "status": "optional-growth-candidate",
+      "reason": "普通品牌简明档案已满足当前数据真实性要求，可按上线后 GSC 曝光词渐进扩充至 A 级深评"
+    }
+  ]
+}

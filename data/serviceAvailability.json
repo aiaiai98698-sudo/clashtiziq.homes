@@ -1,0 +1,614 @@
+[
+  {
+    "brandId": "guangsuyun",
+    "brandName": "光速云",
+    "evidenceStatus": "本站真实实测",
+    "observedAt": "2026-08-19 12:13 CST（按采集时间戳归档）",
+    "evidenceId": "EV-020",
+    "services": {
+      "ChatGPT": "实测部分节点解锁",
+      "Claude": "资料记载支持",
+      "Gemini": "实测部分节点解锁",
+      "Netflix": "实测部分节点解锁",
+      "Disney+": "实测部分节点解锁",
+      "YouTube": "实测部分节点解锁",
+      "TikTok": "实测部分节点解锁",
+      "Spotify": "资料记载支持"
+    },
+    "note": "具备 2026-08-19 实测流媒体/AI 检测截图（部分节点解锁，存在地区差异，详见证据页）。"
+  },
+  {
+    "brandId": "twilight",
+    "brandName": "暮光加速",
+    "evidenceStatus": "用户提供资料",
+    "observedAt": null,
+    "evidenceId": null,
+    "services": {
+      "ChatGPT": "资料记载支持",
+      "Claude": "资料记载支持",
+      "Gemini": "视节点而定",
+      "Netflix": "资料记载支持",
+      "Disney+": "资料记载支持",
+      "YouTube": "资料记载支持",
+      "TikTok": "资料记载支持",
+      "Spotify": "资料记载支持"
+    },
+    "note": "原品牌资料记载的平台兼容说明，实际可用性随节点 IP 与平台风控策略动态变化。"
+  },
+  {
+    "brandId": "flycat",
+    "brandName": "飞猫云",
+    "evidenceStatus": "用户提供资料",
+    "observedAt": null,
+    "evidenceId": null,
+    "services": {
+      "ChatGPT": "资料记载支持",
+      "Claude": "资料记载支持",
+      "Gemini": "视节点而定",
+      "Netflix": "资料记载支持",
+      "Disney+": "资料记载支持",
+      "YouTube": "资料记载支持",
+      "TikTok": "资料记载支持",
+      "Spotify": "资料记载支持"
+    },
+    "note": "原品牌资料记载的平台兼容说明，实际可用性随节点 IP 与平台风控策略动态变化。"
+  },
+  {
+    "brandId": "breezenet",
+    "brandName": "微风网络",
+    "evidenceStatus": "用户提供资料",
+    "observedAt": null,
+    "evidenceId": null,
+    "services": {
+      "ChatGPT": "资料记载支持",
+      "Claude": "资料记载支持",
+      "Gemini": "视节点而定",
+      "Netflix": "资料记载支持",
+      "Disney+": "资料记载支持",
+      "YouTube": "资料记载支持",
+      "TikTok": "资料记载支持",
+      "Spotify": "资料记载支持"
+    },
+    "note": "原品牌资料记载的平台兼容说明，实际可用性随节点 IP 与平台风控策略动态变化。"
+  },
+  {
+    "brandId": "dalaoyun",
+    "brandName": "大佬云",
+    "evidenceStatus": "用户提供资料",
+    "observedAt": null,
+    "evidenceId": null,
+    "services": {
+      "ChatGPT": "未测试",
+      "Claude": "未测试",
+      "Gemini": "未测试",
+      "Netflix": "未测试",
+      "Disney+": "未测试",
+      "YouTube": "未测试",
+      "TikTok": "未测试",
+      "Spotify": "未测试"
+    },
+    "note": "资料未提供完整 AI 与流媒体解锁清单，具体以实测与当前节点状态为准。"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "brandName": "星岛梦",
+    "evidenceStatus": "用户提供资料",
+    "observedAt": null,
+    "evidenceId": null,
+    "services": {
+      "ChatGPT": "资料记载支持",
+      "Claude": "资料记载支持",
+      "Gemini": "视节点而定",
+      "Netflix": "资料记载支持",
+      "Disney+": "资料记载支持",
+      "YouTube": "资料记载支持",
+      "TikTok": "资料记载支持",
+      "Spotify": "资料记载支持"
+    },
+    "note": "原品牌资料记载的平台兼容说明，实际可用性随节点 IP 与平台风控策略动态变化。"
+  },
+  {
+    "brandId": "jilianyun",
+    "brandName": "极连云",
+    "evidenceStatus": "用户提供资料",
+    "observedAt": null,
+    "evidenceId": null,
+    "services": {
+      "ChatGPT": "未测试",
+      "Claude": "未测试",
+      "Gemini": "未测试",
+      "Netflix": "未测试",
+      "Disney+": "未测试",
+      "YouTube": "未测试",
+      "TikTok": "未测试",
+      "Spotify": "未测试"
+    },
+    "note": "资料未提供完整 AI 与流媒体解锁清单，具体以实测与当前节点状态为准。"
+  },
+  {
+    "brandId": "speedworld",
+    "brandName": "速界",
+    "evidenceStatus": "用户提供资料",
+    "observedAt": null,
+    "evidenceId": null,
+    "services": {
+      "ChatGPT": "未测试",
+      "Claude": "未测试",
+      "Gemini": "未测试",
+      "Netflix": "未测试",
+      "Disney+": "未测试",
+      "YouTube": "未测试",
+      "TikTok": "未测试",
+      "Spotify": "未测试"
+    },
+    "note": "资料未提供完整 AI 与流媒体解锁清单，具体以实测与当前节点状态为准。"
+  },
+  {
+    "brandId": "invisible",
+    "brandName": "隐形人",
+    "evidenceStatus": "用户提供资料",
+    "observedAt": null,
+    "evidenceId": null,
+    "services": {
+      "ChatGPT": "资料记载支持",
+      "Claude": "视节点而定",
+      "Gemini": "视节点而定",
+      "Netflix": "资料记载支持",
+      "Disney+": "资料记载支持",
+      "YouTube": "资料记载支持",
+      "TikTok": "视节点而定",
+      "Spotify": "资料记载支持"
+    },
+    "note": "原品牌资料记载的平台兼容说明，实际可用性随节点 IP 与平台风控策略动态变化。"
+  },
+  {
+    "brandId": "u1s1",
+    "brandName": "U1S1",
+    "evidenceStatus": "用户提供资料",
+    "observedAt": null,
+    "evidenceId": null,
+    "services": {
+      "ChatGPT": "资料记载支持",
+      "Claude": "资料记载支持",
+      "Gemini": "视节点而定",
+      "Netflix": "资料记载支持",
+      "Disney+": "资料记载支持",
+      "YouTube": "资料记载支持",
+      "TikTok": "资料记载支持",
+      "Spotify": "资料记载支持"
+    },
+    "note": "原品牌资料记载的平台兼容说明，实际可用性随节点 IP 与平台风控策略动态变化。"
+  },
+  {
+    "brandId": "weitu",
+    "brandName": "唯兔云",
+    "evidenceStatus": "用户提供资料",
+    "observedAt": null,
+    "evidenceId": null,
+    "services": {
+      "ChatGPT": "资料记载支持",
+      "Claude": "资料记载支持",
+      "Gemini": "视节点而定",
+      "Netflix": "资料记载支持",
+      "Disney+": "资料记载支持",
+      "YouTube": "资料记载支持",
+      "TikTok": "资料记载支持",
+      "Spotify": "资料记载支持"
+    },
+    "note": "原品牌资料记载的平台兼容说明，实际可用性随节点 IP 与平台风控策略动态变化。"
+  },
+  {
+    "brandId": "guangnianti",
+    "brandName": "光年梯",
+    "evidenceStatus": "用户提供资料",
+    "observedAt": null,
+    "evidenceId": null,
+    "services": {
+      "ChatGPT": "未测试",
+      "Claude": "未测试",
+      "Gemini": "未测试",
+      "Netflix": "未测试",
+      "Disney+": "未测试",
+      "YouTube": "未测试",
+      "TikTok": "未测试",
+      "Spotify": "未测试"
+    },
+    "note": "资料未提供完整 AI 与流媒体解锁清单，具体以实测与当前节点状态为准。"
+  },
+  {
+    "brandId": "kuaili",
+    "brandName": "快狸",
+    "evidenceStatus": "用户提供资料",
+    "observedAt": null,
+    "evidenceId": null,
+    "services": {
+      "ChatGPT": "未测试",
+      "Claude": "未测试",
+      "Gemini": "未测试",
+      "Netflix": "未测试",
+      "Disney+": "未测试",
+      "YouTube": "未测试",
+      "TikTok": "未测试",
+      "Spotify": "未测试"
+    },
+    "note": "原品牌资料记载的平台兼容说明，实际可用性随节点 IP 与平台风控策略动态变化。"
+  },
+  {
+    "brandId": "ermaoyun",
+    "brandName": "二猫云",
+    "evidenceStatus": "用户提供资料",
+    "observedAt": null,
+    "evidenceId": null,
+    "services": {
+      "ChatGPT": "资料记载支持",
+      "Claude": "视节点而定",
+      "Gemini": "视节点而定",
+      "Netflix": "资料记载支持",
+      "Disney+": "资料记载支持",
+      "YouTube": "资料记载支持",
+      "TikTok": "资料记载支持",
+      "Spotify": "资料记载支持"
+    },
+    "note": "原品牌资料记载的平台兼容说明，实际可用性随节点 IP 与平台风控策略动态变化。"
+  },
+  {
+    "brandId": "roxi",
+    "brandName": "Roxi",
+    "evidenceStatus": "用户提供资料",
+    "observedAt": null,
+    "evidenceId": null,
+    "services": {
+      "ChatGPT": "未测试",
+      "Claude": "未测试",
+      "Gemini": "未测试",
+      "Netflix": "未测试",
+      "Disney+": "未测试",
+      "YouTube": "未测试",
+      "TikTok": "未测试",
+      "Spotify": "未测试"
+    },
+    "note": "资料未提供完整 AI 与流媒体解锁清单，具体以实测与当前节点状态为准。"
+  },
+  {
+    "brandId": "xiaoming-cloud",
+    "brandName": "小明 Cloud",
+    "evidenceStatus": "用户提供资料",
+    "observedAt": null,
+    "evidenceId": null,
+    "services": {
+      "ChatGPT": "视节点而定",
+      "Claude": "资料记载支持",
+      "Gemini": "视节点而定",
+      "Netflix": "资料记载支持",
+      "Disney+": "资料记载支持",
+      "YouTube": "资料记载支持",
+      "TikTok": "资料记载支持",
+      "Spotify": "资料记载支持"
+    },
+    "note": "原品牌资料记载的平台兼容说明，实际可用性随节点 IP 与平台风控策略动态变化。"
+  },
+  {
+    "brandId": "worryfree",
+    "brandName": "无忧链接",
+    "evidenceStatus": "本站真实实测",
+    "observedAt": "2026-07-18 21:47:23 CST",
+    "evidenceId": "EV-019",
+    "services": {
+      "ChatGPT": "资料记载支持",
+      "Claude": "资料记载支持",
+      "Gemini": "视节点而定",
+      "Netflix": "实测部分节点解锁",
+      "Disney+": "实测部分节点解锁",
+      "YouTube": "实测部分节点解锁",
+      "TikTok": "资料记载支持",
+      "Spotify": "资料记载支持"
+    },
+    "note": "具备 2026-07-18 御三家流媒体解锁检测截图（50 节点中多数解锁，个别节点送中）。"
+  },
+  {
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "evidenceStatus": "用户提供资料",
+    "observedAt": null,
+    "evidenceId": null,
+    "services": {
+      "ChatGPT": "资料记载支持",
+      "Claude": "资料记载支持",
+      "Gemini": "视节点而定",
+      "Netflix": "资料记载支持",
+      "Disney+": "资料记载支持",
+      "YouTube": "资料记载支持",
+      "TikTok": "资料记载支持",
+      "Spotify": "资料记载支持"
+    },
+    "note": "原品牌资料记载的平台兼容说明，实际可用性随节点 IP 与平台风控策略动态变化。"
+  },
+  {
+    "brandId": "yuzoucloud",
+    "brandName": "宇宙云",
+    "evidenceStatus": "用户提供资料",
+    "observedAt": null,
+    "evidenceId": null,
+    "services": {
+      "ChatGPT": "未测试",
+      "Claude": "未测试",
+      "Gemini": "未测试",
+      "Netflix": "未测试",
+      "Disney+": "未测试",
+      "YouTube": "未测试",
+      "TikTok": "未测试",
+      "Spotify": "未测试"
+    },
+    "note": "原品牌资料记载的平台兼容说明，实际可用性随节点 IP 与平台风控策略动态变化。"
+  },
+  {
+    "brandId": "civetnet",
+    "brandName": "灵猫网络",
+    "evidenceStatus": "用户提供资料",
+    "observedAt": null,
+    "evidenceId": null,
+    "services": {
+      "ChatGPT": "资料记载支持",
+      "Claude": "资料记载支持",
+      "Gemini": "视节点而定",
+      "Netflix": "资料记载支持",
+      "Disney+": "资料记载支持",
+      "YouTube": "资料记载支持",
+      "TikTok": "资料记载支持",
+      "Spotify": "资料记载支持"
+    },
+    "note": "原品牌资料记载的平台兼容说明，实际可用性随节点 IP 与平台风控策略动态变化。"
+  },
+  {
+    "brandId": "yifanyun",
+    "brandName": "一翻云",
+    "evidenceStatus": "用户提供资料",
+    "observedAt": null,
+    "evidenceId": null,
+    "services": {
+      "ChatGPT": "资料记载支持",
+      "Claude": "资料记载支持",
+      "Gemini": "视节点而定",
+      "Netflix": "资料记载支持",
+      "Disney+": "资料记载支持",
+      "YouTube": "资料记载支持",
+      "TikTok": "资料记载支持",
+      "Spotify": "资料记载支持"
+    },
+    "note": "原品牌资料记载的平台兼容说明，实际可用性随节点 IP 与平台风控策略动态变化。"
+  },
+  {
+    "brandId": "sogoyun",
+    "brandName": "SOGO云",
+    "evidenceStatus": "用户提供资料",
+    "observedAt": null,
+    "evidenceId": null,
+    "services": {
+      "ChatGPT": "资料记载支持",
+      "Claude": "视节点而定",
+      "Gemini": "视节点而定",
+      "Netflix": "资料记载支持",
+      "Disney+": "资料记载支持",
+      "YouTube": "资料记载支持",
+      "TikTok": "资料记载支持",
+      "Spotify": "视节点而定"
+    },
+    "note": "原品牌资料记载的平台兼容说明，实际可用性随节点 IP 与平台风控策略动态变化。"
+  },
+  {
+    "brandId": "kexinyun",
+    "brandName": "可信云",
+    "evidenceStatus": "用户提供资料",
+    "observedAt": null,
+    "evidenceId": null,
+    "services": {
+      "ChatGPT": "未测试",
+      "Claude": "未测试",
+      "Gemini": "未测试",
+      "Netflix": "未测试",
+      "Disney+": "未测试",
+      "YouTube": "未测试",
+      "TikTok": "未测试",
+      "Spotify": "未测试"
+    },
+    "note": "资料未提供完整 AI 与流媒体解锁清单，具体以实测与当前节点状态为准。"
+  },
+  {
+    "brandId": "flashleap",
+    "brandName": "闪跃",
+    "evidenceStatus": "用户提供资料",
+    "observedAt": null,
+    "evidenceId": null,
+    "services": {
+      "ChatGPT": "资料记载支持",
+      "Claude": "资料记载支持",
+      "Gemini": "视节点而定",
+      "Netflix": "资料记载支持",
+      "Disney+": "资料记载支持",
+      "YouTube": "资料记载支持",
+      "TikTok": "资料记载支持",
+      "Spotify": "资料记载支持"
+    },
+    "note": "原品牌资料记载的平台兼容说明，实际可用性随节点 IP 与平台风控策略动态变化。"
+  },
+  {
+    "brandId": "globalcloud",
+    "brandName": "全球云",
+    "evidenceStatus": "用户提供资料",
+    "observedAt": null,
+    "evidenceId": null,
+    "services": {
+      "ChatGPT": "资料记载支持",
+      "Claude": "资料记载支持",
+      "Gemini": "视节点而定",
+      "Netflix": "资料记载支持",
+      "Disney+": "资料记载支持",
+      "YouTube": "资料记载支持",
+      "TikTok": "资料记载支持",
+      "Spotify": "资料记载支持"
+    },
+    "note": "原品牌资料记载的平台兼容说明，实际可用性随节点 IP 与平台风控策略动态变化。"
+  },
+  {
+    "brandId": "shandianshu",
+    "brandName": "闪电鼠",
+    "evidenceStatus": "用户提供资料",
+    "observedAt": null,
+    "evidenceId": null,
+    "services": {
+      "ChatGPT": "未测试",
+      "Claude": "未测试",
+      "Gemini": "未测试",
+      "Netflix": "未测试",
+      "Disney+": "未测试",
+      "YouTube": "未测试",
+      "TikTok": "未测试",
+      "Spotify": "未测试"
+    },
+    "note": "资料未提供完整 AI 与流媒体解锁清单，具体以实测与当前节点状态为准。"
+  },
+  {
+    "brandId": "yunjiexian",
+    "brandName": "云界线",
+    "evidenceStatus": "用户提供资料",
+    "observedAt": null,
+    "evidenceId": null,
+    "services": {
+      "ChatGPT": "未测试",
+      "Claude": "未测试",
+      "Gemini": "未测试",
+      "Netflix": "未测试",
+      "Disney+": "未测试",
+      "YouTube": "未测试",
+      "TikTok": "未测试",
+      "Spotify": "未测试"
+    },
+    "note": "资料未提供完整 AI 与流媒体解锁清单，具体以实测与当前节点状态为准。"
+  },
+  {
+    "brandId": "liulianyun",
+    "brandName": "榴莲云",
+    "evidenceStatus": "用户提供资料",
+    "observedAt": null,
+    "evidenceId": null,
+    "services": {
+      "ChatGPT": "未测试",
+      "Claude": "未测试",
+      "Gemini": "未测试",
+      "Netflix": "未测试",
+      "Disney+": "未测试",
+      "YouTube": "未测试",
+      "TikTok": "未测试",
+      "Spotify": "未测试"
+    },
+    "note": "资料未提供完整 AI 与流媒体解锁清单，具体以实测与当前节点状态为准。"
+  },
+  {
+    "brandId": "shenxing",
+    "brandName": "神行加速",
+    "evidenceStatus": "用户提供资料",
+    "observedAt": null,
+    "evidenceId": null,
+    "services": {
+      "ChatGPT": "未测试",
+      "Claude": "未测试",
+      "Gemini": "未测试",
+      "Netflix": "未测试",
+      "Disney+": "未测试",
+      "YouTube": "未测试",
+      "TikTok": "未测试",
+      "Spotify": "未测试"
+    },
+    "note": "资料未提供完整 AI 与流媒体解锁清单，具体以实测与当前节点状态为准。"
+  },
+  {
+    "brandId": "huanqiuti",
+    "brandName": "环球梯",
+    "evidenceStatus": "用户提供资料",
+    "observedAt": null,
+    "evidenceId": null,
+    "services": {
+      "ChatGPT": "未测试",
+      "Claude": "未测试",
+      "Gemini": "未测试",
+      "Netflix": "未测试",
+      "Disney+": "未测试",
+      "YouTube": "未测试",
+      "TikTok": "未测试",
+      "Spotify": "未测试"
+    },
+    "note": "资料未提供完整 AI 与流媒体解锁清单，具体以实测与当前节点状态为准。"
+  },
+  {
+    "brandId": "tiziyun",
+    "brandName": "梯子云",
+    "evidenceStatus": "用户提供资料",
+    "observedAt": null,
+    "evidenceId": null,
+    "services": {
+      "ChatGPT": "未测试",
+      "Claude": "未测试",
+      "Gemini": "未测试",
+      "Netflix": "未测试",
+      "Disney+": "未测试",
+      "YouTube": "未测试",
+      "TikTok": "未测试",
+      "Spotify": "未测试"
+    },
+    "note": "资料未提供完整 AI 与流媒体解锁清单，具体以实测与当前节点状态为准。"
+  },
+  {
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "evidenceStatus": "用户提供资料",
+    "observedAt": null,
+    "evidenceId": null,
+    "services": {
+      "ChatGPT": "未测试",
+      "Claude": "未测试",
+      "Gemini": "未测试",
+      "Netflix": "未测试",
+      "Disney+": "未测试",
+      "YouTube": "未测试",
+      "TikTok": "资料记载支持",
+      "Spotify": "未测试"
+    },
+    "note": "原品牌资料记载的平台兼容说明，实际可用性随节点 IP 与平台风控策略动态变化。"
+  },
+  {
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "evidenceStatus": "用户提供资料",
+    "observedAt": null,
+    "evidenceId": null,
+    "services": {
+      "ChatGPT": "未测试",
+      "Claude": "未测试",
+      "Gemini": "未测试",
+      "Netflix": "未测试",
+      "Disney+": "未测试",
+      "YouTube": "未测试",
+      "TikTok": "未测试",
+      "Spotify": "未测试"
+    },
+    "note": "原品牌资料记载的平台兼容说明，实际可用性随节点 IP 与平台风控策略动态变化。"
+  },
+  {
+    "brandId": "edgenova",
+    "brandName": "边缘节点",
+    "evidenceStatus": "用户提供资料",
+    "observedAt": null,
+    "evidenceId": null,
+    "services": {
+      "ChatGPT": "未测试",
+      "Claude": "未测试",
+      "Gemini": "未测试",
+      "Netflix": "未测试",
+      "Disney+": "未测试",
+      "YouTube": "未测试",
+      "TikTok": "未测试",
+      "Spotify": "未测试"
+    },
+    "note": "资料未提供完整 AI 与流媒体解锁清单，具体以实测与当前节点状态为准。"
+  }
+]

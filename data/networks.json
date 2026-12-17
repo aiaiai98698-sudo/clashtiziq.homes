@@ -1,0 +1,66 @@
+[
+  {
+    "id": "net-iepl",
+    "name": "IEPL 国际以太网专线",
+    "slug": "iepl-vs-iplc",
+    "category": "企业级点对点内网专线",
+    "summary": "IEPL（International Ethernet Private Line）基于以太网二层传输，支持多业务复用与灵活带宽调度，是中高端机场主流跨境专线形态。",
+    "characteristics": [
+      "跨境段走运营商私有传输通道，规避公网国际出口高峰拥塞",
+      "延迟通常较低且抖动相对收敛",
+      "需结合国内 BGP 入口与境外落地节点共同评估"
+    ],
+    "misconceptions": [
+      "“标注 IEPL”不自动保证所有时段满速，仍受单节点负载、倍率与限速策略制约"
+    ],
+    "canonicalUrl": "/wiki/iepl-vs-iplc/"
+  },
+  {
+    "id": "net-iplc",
+    "name": "IPLC 国际私用出租线路",
+    "slug": "iepl-vs-iplc",
+    "category": "传统点对点跨境专线",
+    "summary": "IPLC（International Private Leased Circuit）指端到端物理或逻辑隔离的国际私有电路，成本高昂，常用于企业内网与高要求跨境业务。",
+    "characteristics": [
+      "端到端路由固定、跳数少、物理隔离度高",
+      "对实时交互、远程办公与低抖动场景较友好",
+      "通常在旗舰或定制套餐中提供"
+    ],
+    "misconceptions": [
+      "部分服务商在宣传中混用 IEPL 与 IPLC 称谓，不能仅凭名称推断物理独享"
+    ],
+    "canonicalUrl": "/wiki/iepl-vs-iplc/"
+  },
+  {
+    "id": "net-bgp",
+    "name": "BGP 多线中转",
+    "slug": "bgp-transit",
+    "category": "多运营商智能路由接入",
+    "summary": "通过电信、联通、移动多线 BGP 机房作为国内入口，将用户流量聚合后再转发至境外落地节点，改善跨网互联丢包。",
+    "characteristics": [
+      "兼顾三网接入质量，降低跨运营商访问延迟",
+      "入口故障时可较快切换备份路由",
+      "成本低于纯专线，性价比较平衡"
+    ],
+    "misconceptions": [
+      "BGP 仅说明接入侧路由方式，跨境段究竟走公网还是专线仍需区分"
+    ],
+    "canonicalUrl": "/wiki/bgp-transit/"
+  },
+  {
+    "id": "net-native-ip",
+    "name": "原生 IP 与家宽/住宅 IP",
+    "slug": "native-ip",
+    "category": "落地出口 IP 属性",
+    "summary": "原生 IP 指 IP 注册归属地与实际广播所在地一致的出口地址；住宅 IP 归属居民宽带 ASN，二者直接影响流媒体与 AI 风控判定。",
+    "characteristics": [
+      "原生 IP 与低风险住宅 IP 更容易通过地区内容库校验",
+      "共享出口 IP 即便原生，也可能因多人高并发触发风控",
+      "流媒体解锁常依赖 DNS 解锁或落地代理，需与纯原生 IP 区分"
+    ],
+    "misconceptions": [
+      "原生 IP ≠ 永久解锁 ChatGPT 或 Netflix，平台 IP 库会持续更新"
+    ],
+    "canonicalUrl": "/wiki/native-ip/"
+  }
+]

@@ -1,0 +1,258 @@
+[
+  {
+    "code": "HK",
+    "name": "香港",
+    "brandCount": 19,
+    "brandIds": [
+      "guangsuyun",
+      "twilight",
+      "flycat",
+      "breezenet",
+      "xingdaomeng",
+      "invisible",
+      "u1s1",
+      "weitu",
+      "kuaili",
+      "ermaoyun",
+      "xiaoming-cloud",
+      "worryfree",
+      "firefly",
+      "civetnet",
+      "yifanyun",
+      "sogoyun",
+      "flashleap",
+      "globalcloud",
+      "tiziyun"
+    ],
+    "typicalUseCases": [
+      "低延迟日常访问",
+      "跨境办公"
+    ],
+    "note": "依据各品牌资料中提及的地区名称统计，不代表服务器真实物理机房位置或实时在线节点数。"
+  },
+  {
+    "code": "TW",
+    "name": "台湾",
+    "brandCount": 20,
+    "brandIds": [
+      "guangsuyun",
+      "twilight",
+      "flycat",
+      "breezenet",
+      "xingdaomeng",
+      "invisible",
+      "u1s1",
+      "weitu",
+      "kuaili",
+      "ermaoyun",
+      "xiaoming-cloud",
+      "worryfree",
+      "firefly",
+      "civetnet",
+      "yifanyun",
+      "sogoyun",
+      "flashleap",
+      "globalcloud",
+      "tiziyun",
+      "lingdongcloud"
+    ],
+    "typicalUseCases": [
+      "低延迟日常访问",
+      "跨境办公"
+    ],
+    "note": "依据各品牌资料中提及的地区名称统计，不代表服务器真实物理机房位置或实时在线节点数。"
+  },
+  {
+    "code": "JP",
+    "name": "日本",
+    "brandCount": 19,
+    "brandIds": [
+      "guangsuyun",
+      "twilight",
+      "flycat",
+      "breezenet",
+      "xingdaomeng",
+      "invisible",
+      "u1s1",
+      "weitu",
+      "kuaili",
+      "ermaoyun",
+      "xiaoming-cloud",
+      "worryfree",
+      "firefly",
+      "civetnet",
+      "yifanyun",
+      "sogoyun",
+      "flashleap",
+      "globalcloud",
+      "tiziyun"
+    ],
+    "typicalUseCases": [
+      "低延迟日常访问",
+      "跨境办公"
+    ],
+    "note": "依据各品牌资料中提及的地区名称统计，不代表服务器真实物理机房位置或实时在线节点数。"
+  },
+  {
+    "code": "SG",
+    "name": "新加坡",
+    "brandCount": 19,
+    "brandIds": [
+      "guangsuyun",
+      "twilight",
+      "flycat",
+      "breezenet",
+      "xingdaomeng",
+      "invisible",
+      "u1s1",
+      "weitu",
+      "kuaili",
+      "ermaoyun",
+      "xiaoming-cloud",
+      "worryfree",
+      "firefly",
+      "civetnet",
+      "yifanyun",
+      "sogoyun",
+      "flashleap",
+      "globalcloud",
+      "tiziyun"
+    ],
+    "typicalUseCases": [
+      "低延迟日常访问",
+      "跨境办公"
+    ],
+    "note": "依据各品牌资料中提及的地区名称统计，不代表服务器真实物理机房位置或实时在线节点数。"
+  },
+  {
+    "code": "US",
+    "name": "美国",
+    "brandCount": 20,
+    "brandIds": [
+      "guangsuyun",
+      "twilight",
+      "flycat",
+      "breezenet",
+      "xingdaomeng",
+      "invisible",
+      "u1s1",
+      "weitu",
+      "kuaili",
+      "ermaoyun",
+      "xiaoming-cloud",
+      "worryfree",
+      "firefly",
+      "civetnet",
+      "yifanyun",
+      "sogoyun",
+      "flashleap",
+      "globalcloud",
+      "tiziyun",
+      "lingdongcloud"
+    ],
+    "typicalUseCases": [
+      "AI 服务与美区流媒体",
+      "海外电商"
+    ],
+    "note": "依据各品牌资料中提及的地区名称统计，不代表服务器真实物理机房位置或实时在线节点数。"
+  },
+  {
+    "code": "KR",
+    "name": "韩国",
+    "brandCount": 1,
+    "brandIds": [
+      "xingdaomeng"
+    ],
+    "typicalUseCases": [
+      "小众地区内容与业务分流"
+    ],
+    "note": "依据各品牌资料中提及的地区名称统计，不代表服务器真实物理机房位置或实时在线节点数。"
+  },
+  {
+    "code": "MY",
+    "name": "马来西亚",
+    "brandCount": 2,
+    "brandIds": [
+      "guangsuyun",
+      "kuaili"
+    ],
+    "typicalUseCases": [
+      "小众地区内容与业务分流"
+    ],
+    "note": "依据各品牌资料中提及的地区名称统计，不代表服务器真实物理机房位置或实时在线节点数。"
+  },
+  {
+    "code": "GB",
+    "name": "英国",
+    "brandCount": 1,
+    "brandIds": [
+      "guangsuyun"
+    ],
+    "typicalUseCases": [
+      "小众地区内容与业务分流"
+    ],
+    "note": "依据各品牌资料中提及的地区名称统计，不代表服务器真实物理机房位置或实时在线节点数。"
+  },
+  {
+    "code": "DE",
+    "name": "德国",
+    "brandCount": 2,
+    "brandIds": [
+      "guangsuyun",
+      "kuaili"
+    ],
+    "typicalUseCases": [
+      "小众地区内容与业务分流"
+    ],
+    "note": "依据各品牌资料中提及的地区名称统计，不代表服务器真实物理机房位置或实时在线节点数。"
+  },
+  {
+    "code": "FR",
+    "name": "法国",
+    "brandCount": 1,
+    "brandIds": [
+      "guangsuyun"
+    ],
+    "typicalUseCases": [
+      "小众地区内容与业务分流"
+    ],
+    "note": "依据各品牌资料中提及的地区名称统计，不代表服务器真实物理机房位置或实时在线节点数。"
+  },
+  {
+    "code": "TR",
+    "name": "土耳其",
+    "brandCount": 1,
+    "brandIds": [
+      "guangsuyun"
+    ],
+    "typicalUseCases": [
+      "小众地区内容与业务分流"
+    ],
+    "note": "依据各品牌资料中提及的地区名称统计，不代表服务器真实物理机房位置或实时在线节点数。"
+  },
+  {
+    "code": "TH",
+    "name": "泰国",
+    "brandCount": 2,
+    "brandIds": [
+      "guangsuyun",
+      "kuaili"
+    ],
+    "typicalUseCases": [
+      "小众地区内容与业务分流"
+    ],
+    "note": "依据各品牌资料中提及的地区名称统计，不代表服务器真实物理机房位置或实时在线节点数。"
+  },
+  {
+    "code": "BR",
+    "name": "巴西",
+    "brandCount": 1,
+    "brandIds": [
+      "guangsuyun"
+    ],
+    "typicalUseCases": [
+      "小众地区内容与业务分流"
+    ],
+    "note": "依据各品牌资料中提及的地区名称统计，不代表服务器真实物理机房位置或实时在线节点数。"
+  }
+]

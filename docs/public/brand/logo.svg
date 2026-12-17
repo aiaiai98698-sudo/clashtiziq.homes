@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="40" viewBox="0 0 180 40" fill="none">
+  <defs>
+    <linearGradient id="atlasGrad" x1="2" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4338CA"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="18" y1="8" x2="34" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E11D48"/>
+      <stop offset="100%" stop-color="#FB7185"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="4" width="32" height="32" rx="9" fill="url(#atlasGrad)"/>
+  <path d="M11 20L18 11L25 20L18 29L11 20Z" stroke="#FFFFFF" stroke-width="2" fill="none"/>
+  <circle cx="18" cy="11" r="2.3" fill="#FFFFFF"/>
+  <circle cx="25" cy="20" r="2.3" fill="url(#accentGrad)"/>
+  <circle cx="18" cy="29" r="2.3" fill="#FFFFFF"/>
+  <circle cx="11" cy="20" r="2.3" fill="#FFFFFF"/>
+  <circle cx="18" cy="20" r="2.2" fill="#E0E7FF"/>
+  <text x="43" y="21" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="800" letter-spacing="-0.3">clash梯子全</text>
+  <text x="43" y="33" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600">CLASHTIZIQ.HOMES</text>
+</svg>
